@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<!--
+  RSL Inc. website - wireframes.html
+  2026-12-10  Original creation: week 2 sitemap and low-fidelity wireframes for every page
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sitemap &amp; Wireframes | RSL Inc. website (week 2)</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { --g1:#f2f2f2; --g2:#d9d9d9; --g3:#9a9a9a; --ink:#222; }
+    * { box-sizing: border-box; }
+    body { margin:0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color:var(--ink); background:#fafafa; }
+    header.doc { padding: 2rem 1.5rem 1rem; max-width: 1100px; margin: auto; }
+    h1 { margin: 0 0 .25rem; font-size: 1.8rem; }
+    .meta { color:#666; margin:0 0 1rem; }
+    nav.toc a { margin-right: 1rem; }
+    section.page { max-width: 1100px; margin: 2rem auto; padding: 0 1.5rem; }
+    section.page > h2 { border-bottom: 2px solid var(--ink); padding-bottom: .3rem; }
+    .notes { color:#555; font-size:.9rem; margin:.5rem 0 1rem; }
+    .frames { display:grid; grid-template-columns: 1fr 260px; gap: 2rem; align-items:start; }
+    @media (max-width: 860px){ .frames { grid-template-columns: 1fr; } }
+    .frame { background:#fff; border:2px solid var(--ink); border-radius:6px; overflow:hidden; }
+    .frame-label { font-size:.75rem; text-transform:uppercase; letter-spacing:.08em; color:#666; margin-bottom:.35rem; }
+    .blk { border-bottom: 1px dashed var(--g3); padding: .9rem 1rem; position:relative; }
+    .blk:last-child { border-bottom:0; }
+    .tag { position:absolute; right:.5rem; top:.4rem; font-size:.7rem; color:#888; font-family: ui-monospace, Consolas, monospace; }
+    .row { display:flex; gap:.6rem; align-items:center; flex-wrap:wrap; }
+    .col2 { display:grid; grid-template-columns:1.2fr 1fr; gap:1rem; align-items:center; }
+    .col4 { display:grid; grid-template-columns:repeat(4,1fr); gap:.6rem; }
+    .col3 { display:grid; grid-template-columns:repeat(3,1fr); gap:.6rem; }
+    .m .col2, .m .col4, .m .col3 { grid-template-columns:1fr; }
+    .box { background:var(--g2); border-radius:4px; min-height:1rem; }
+    .img { background: var(--g1) linear-gradient(to top right, transparent 49.5%, var(--g3) 50%, transparent 50.5%), var(--g1) linear-gradient(to top left, transparent 49.5%, var(--g3) 50%, transparent 50.5%); background-blend-mode: multiply; border:1px solid var(--g3); border-radius:4px; }
+    .line { height:.55rem; background:var(--g2); border-radius:4px; margin:.35rem 0; }
+    .line.w60{width:60%} .line.w40{width:40%} .line.w80{width:80%} .line.w30{width:30%}
+    .h { height:1.1rem; background:#555; border-radius:3px; margin:.3rem 0 .5rem; }
+    .h.big { height:1.6rem; width:85%; }
+    .btn { display:inline-block; border:2px solid var(--ink); border-radius:4px; padding:.2rem .7rem; font-size:.75rem; font-weight:600; }
+    .btn.fill { background:var(--ink); color:#fff; }
+    .card { border:1px solid var(--g3); border-radius:4px; padding:.6rem; }
+    .logo { border:2px solid var(--ink); padding:.1rem .5rem; font-weight:700; font-size:.8rem; }
+    .navs { margin-left:auto; display:flex; gap:.7rem; font-size:.75rem; align-items:center; }
+    .m .navs { display:none; }
+    .hamb { margin-left:auto; display:none; font-size:.8rem; border:1px solid var(--ink); padding:0 .4rem; }
+    .m .hamb { display:block; }
+    .dark { background:#444; } .dark .line, .dark .box { background:#888; } .dark .h { background:#ddd; }
+    .field { border:1px solid var(--g3); border-radius:4px; height:1.6rem; margin:.3rem 0 .6rem; background:#fff; }
+    .field.tall { height:4.5rem; }
+    .lbl { height:.45rem; width:25%; background:var(--g2); border-radius:3px; }
+    .sitemap { font-family: ui-monospace, Consolas, monospace; background:#fff; border:2px solid var(--ink); border-radius:6px; padding:1rem 1.25rem; white-space:pre; overflow-x:auto; }
+    table { border-collapse: collapse; width:100%; background:#fff; font-size:.9rem; }
+    th, td { border:1px solid #ccc; padding:.4rem .6rem; text-align:left; vertical-align:top; }
+    th { background:#eee; }
+  </style>
+</head>
+<body>
+<header class="doc">
+  <h1>RSL Inc. website: sitemap and wireframes</h1>
+  <p class="meta">Contract week 2 (check-in Tue 2026-12-01). Low-fidelity layouts: grey boxes show structure only, not final look. The final look is in the <a href="style-guide.html">style guide</a> and the built <a href="index.html">home page</a>.</p>
+  <nav class="toc"><a href="#sitemap">Sitemap</a><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a><a href="#privacy">Privacy &amp; 404</a></nav>
+</header>
+
+<section class="page" id="sitemap">
+  <h2>Sitemap</h2>
+<div class="sitemap">rslinc (domain to be confirmed)
+│
+├── Home                /index.html
+│     ├── → Services (each service card links to its section)
+│     └── → Contact (primary call to action)
+├── About               /about.html
+├── Services            /services.html
+│     ├── #access        Custom Access databases
+│     ├── #sql-server    SQL Server upgrades
+│     ├── #vba           VBA repair &amp; automation
+│     ├── #support       Support &amp; maintenance
+│     └── #datalink      RSL DataLink (product)
+├── Contact             /contact.html
+│     └── form → thank-you message on the same page
+├── Privacy             /privacy.html   (footer link only)
+└── 404                 /404.html       (not linked)
+
+Header on every page:  Logo · Home · About · Services · [Get in touch]
+Footer on every page:  Logo + one-line summary · Site links · Contact details · © · Privacy</div>
+  <table style="margin-top:1rem">
+    <tr><th>Page</th><th>Main goal</th><th>Primary action</th><th>Built</th></tr>
+    <tr><td>Home</td><td>Say who RSL is and what it does in 5 seconds</td><td>Get in touch</td><td>Week 4, Dec 15</td></tr>
+    <tr><td>About</td><td>Build trust: who is behind the company</td><td>Get in touch</td><td>Week 5, Dec 22</td></tr>
+    <tr><td>Services</td><td>Detail each service so visitors recognise their problem</td><td>Get in touch</td><td>Week 5, Dec 22</td></tr>
+    <tr><td>Contact</td><td>Make getting in touch effortless</td><td>Send message</td><td>Week 6, Dec 29</td></tr>
+    <tr><td>Privacy</td><td>Explain how form details are used</td><td>None</td><td>Week 6, Dec 29</td></tr>
+  </table>
+</section>
+
+<!-- ================= HOME ================= -->
+<section class="page" id="home">
+  <h2>Home</h2>
+  <p class="notes">Order: header, hero (headline, one-line pitch, two buttons, image), trust bar, four service cards, RSL DataLink feature, four-step process, testimonial, call-to-action band, footer. On phones every row stacks into one column and the menu collapses behind a "Menu" button.</p>
+  <div class="frames">
+    <div><div class="frame-label">Desktop</div>
+    <div class="frame">
+      <div class="blk row"><span class="logo">LOGO</span><span class="navs">Home About Services <span class="btn fill">Get in touch</span></span><span class="tag">header</span></div>
+      <div class="blk dark col2" style="padding:1.6rem 1rem"><div><div class="line w30"></div><div class="h big"></div><div class="line w80"></div><div class="line w60"></div><div class="row" style="margin-top:.6rem"><span class="btn fill" style="background:#ddd;color:#222;border-color:#ddd">Talk to us</span><span class="btn" style="border-color:#ddd;color:#ddd">Services</span></div></div><div class="img" style="height:120px"></div><span class="tag" style="color:#ddd">hero</span></div>
+      <div class="blk row" style="justify-content:space-between"><div class="line w30" style="width:18%"></div><div class="line" style="width:18%"></div><div class="line" style="width:18%"></div><div class="line" style="width:18%"></div><span class="tag">trust bar</span></div>
+      <div class="blk"><div class="line w30"></div><div class="h" style="width:50%"></div><div class="col4" style="margin-top:.6rem"><div class="card"><div class="box" style="width:24px;height:24px"></div><div class="h" style="width:70%"></div><div class="line"></div><div class="line w60"></div></div><div class="card"><div class="box" style="width:24px;height:24px"></div><div class="h" style="width:70%"></div><div class="line"></div><div class="line w60"></div></div><div class="card"><div class="box" style="width:24px;height:24px"></div><div class="h" style="width:70%"></div><div class="line"></div><div class="line w60"></div></div><div class="card"><div class="box" style="width:24px;height:24px"></div><div class="h" style="width:70%"></div><div class="line"></div><div class="line w60"></div></div></div><span class="tag">services ×4</span></div>
+      <div class="blk col2"><div><div class="line w30"></div><div class="h"></div><div class="line"></div><div class="line w80"></div><div class="line w60"></div><span class="btn">About RSL DataLink</span></div><div class="box" style="height:100px;background:#555"></div><span class="tag">product feature</span></div>
+      <div class="blk"><div class="h" style="width:45%"></div><div class="col4"><div><div class="box" style="width:22px;height:22px;border-radius:50%"></div><div class="line w60"></div><div class="line"></div></div><div><div class="box" style="width:22px;height:22px;border-radius:50%"></div><div class="line w60"></div><div class="line"></div></div><div><div class="box" style="width:22px;height:22px;border-radius:50%"></div><div class="line w60"></div><div class="line"></div></div><div><div class="box" style="width:22px;height:22px;border-radius:50%"></div><div class="line w60"></div><div class="line"></div></div></div><span class="tag">process ×4</span></div>
+      <div class="blk" style="text-align:center"><div class="h" style="width:70%;margin:auto"></div><div class="line w40" style="margin:.5rem auto"></div><span class="tag">testimonial</span></div>
+      <div class="blk dark row" style="justify-content:space-between"><div style="width:60%"><div class="h"></div><div class="line w60"></div></div><span class="btn fill" style="background:#ddd;color:#222;border-color:#ddd">Get in touch</span><span class="tag" style="color:#ddd">CTA band</span></div>
+      <div class="blk dark col3"><div><span class="logo" style="border-color:#ddd;color:#ddd">LOGO</span><div class="line w80"></div></div><div><div class="line w40"></div><div class="line w30"></div><div class="line w30"></div></div><div><div class="line w40"></div><div class="line w60"></div><div class="line w60"></div></div><span class="tag" style="color:#ddd">footer</span></div>
+    </div></div>
+    <div><div class="frame-label">Phone</div>
+    <div class="frame m">
+      <div class="blk row"><span class="logo">LOGO</span><span class="hamb">Menu</span></div>
+      <div class="blk dark"><div class="line w40"></div><div class="h big"></div><div class="line"></div><div class="line w80"></div><span class="btn" style="border-color:#ddd;color:#ddd">Talk to us</span><div class="img" style="height:80px;margin-top:.6rem"></div></div>
+      <div class="blk"><div class="line w60"></div><div class="line w60"></div></div>
+      <div class="blk"><div class="h" style="width:70%"></div><div class="card"><div class="h" style="width:60%"></div><div class="line"></div></div><div class="card" style="margin-top:.4rem"><div class="h" style="width:60%"></div><div class="line"></div></div><div class="line w30" style="margin-top:.5rem"></div><span class="tag">cards stack</span></div>
+      <div class="blk"><div class="h"></div><div class="line"></div><div class="box" style="height:60px;background:#555;margin-top:.4rem"></div></div>
+      <div class="blk"><div class="line"></div><div class="line w60"></div><span class="tag">process, testimonial</span></div>
+      <div class="blk dark"><div class="h"></div><span class="btn" style="border-color:#ddd;color:#ddd">Get in touch</span></div>
+      <div class="blk dark"><div class="line w60"></div><div class="line w40"></div></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="page" id="about">
+  <h2>About</h2>
+  <p class="notes">Page title band, company story with photo, Richard S. Leonard bio with headshot, values or "why work with us" (3 items), testimonials, call-to-action band. Needs: headshot, company history, bio, testimonials (see kickoff checklist).</p>
+  <div class="frames">
+    <div><div class="frame-label">Desktop</div>
+    <div class="frame">
+      <div class="blk row"><span class="logo">LOGO</span><span class="navs">Home <u>About</u> Services <span class="btn fill">Get in touch</span></span></div>
+      <div class="blk" style="background:var(--g1)"><div class="line w30"></div><div class="h big" style="width:50%"></div><div class="line w60"></div><span class="tag">page title</span></div>
+      <div class="blk col2"><div><div class="h" style="width:50%"></div><div class="line"></div><div class="line"></div><div class="line w80"></div><div class="line"></div><div class="line w60"></div></div><div class="img" style="height:120px"></div><span class="tag">our story</span></div>
+      <div class="blk col2" style="grid-template-columns:140px 1fr"><div class="img" style="height:150px;border-radius:50%"></div><div><div class="h" style="width:40%"></div><div class="line w30"></div><div class="line"></div><div class="line"></div><div class="line w80"></div></div><span class="tag">founder bio</span></div>
+      <div class="blk"><div class="h" style="width:35%"></div><div class="col3"><div class="card"><div class="h" style="width:60%"></div><div class="line"></div></div><div class="card"><div class="h" style="width:60%"></div><div class="line"></div></div><div class="card"><div class="h" style="width:60%"></div><div class="line"></div></div></div><span class="tag">why us ×3</span></div>
+      <div class="blk" style="text-align:center"><div class="h" style="width:70%;margin:auto"></div><div class="line w40" style="margin:.5rem auto"></div><span class="tag">testimonial</span></div>
+      <div class="blk dark row" style="justify-content:space-between"><div style="width:60%"><div class="h"></div></div><span class="btn" style="border-color:#ddd;color:#ddd">Get in touch</span></div>
+      <div class="blk dark"><div class="line w40"></div><span class="tag" style="color:#ddd">footer</span></div>
+    </div></div>
+    <div><div class="frame-label">Phone</div>
+    <div class="frame m">
+      <div class="blk row"><span class="logo">LOGO</span><span class="hamb">Menu</span></div>
+      <div class="blk" style="background:var(--g1)"><div class="h big"></div></div>
+      <div class="blk"><div class="img" style="height:70px"></div><div class="line"></div><div class="line"></div><div class="line w60"></div></div>
+      <div class="blk"><div class="img" style="height:90px;width:90px;border-radius:50%;margin:auto"></div><div class="h" style="width:60%;margin:.5rem auto"></div><div class="line"></div><div class="line w80"></div></div>
+      <div class="blk"><div class="card"><div class="line"></div></div><div class="card" style="margin-top:.3rem"><div class="line"></div></div></div>
+      <div class="blk dark"><div class="line w60"></div></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="page" id="services">
+  <h2>Services</h2>
+  <p class="notes">Page title band, in-page jump links, then one alternating text/image block per service (Access, SQL Server, VBA, Support), the RSL DataLink product block on a tinted background, a short FAQ, and the call-to-action band. Each block has an anchor so home-page cards link straight to it.</p>
+  <div class="frames">
+    <div><div class="frame-label">Desktop</div>
+    <div class="frame">
+      <div class="blk row"><span class="logo">LOGO</span><span class="navs">Home About <u>Services</u> <span class="btn fill">Get in touch</span></span></div>
+      <div class="blk" style="background:var(--g1)"><div class="h big" style="width:40%"></div><div class="line w60"></div><div class="row" style="margin-top:.5rem"><span class="btn">Access</span><span class="btn">SQL Server</span><span class="btn">VBA</span><span class="btn">Support</span><span class="btn">DataLink</span></div><span class="tag">title + jump links</span></div>
+      <div class="blk col2"><div><div class="h" style="width:55%"></div><div class="line"></div><div class="line w80"></div><div class="line w40"></div><div class="line w40"></div><div class="line w40"></div></div><div class="img" style="height:100px"></div><span class="tag">#access</span></div>
+      <div class="blk col2"><div class="img" style="height:100px"></div><div><div class="h" style="width:55%"></div><div class="line"></div><div class="line w80"></div><div class="line w40"></div><div class="line w40"></div></div><span class="tag">#sql-server</span></div>
+      <div class="blk col2"><div><div class="h" style="width:55%"></div><div class="line"></div><div class="line w80"></div><div class="line w40"></div></div><div class="img" style="height:100px"></div><span class="tag">#vba</span></div>
+      <div class="blk col2"><div class="img" style="height:100px"></div><div><div class="h" style="width:55%"></div><div class="line"></div><div class="line w80"></div></div><span class="tag">#support</span></div>
+      <div class="blk col2" style="background:var(--g1)"><div><div class="line w30"></div><div class="h"></div><div class="line"></div><div class="line w40"></div><div class="line w40"></div><div class="line w40"></div><span class="btn">Ask about a license</span></div><div class="box" style="height:110px;background:#555"></div><span class="tag">#datalink</span></div>
+      <div class="blk"><div class="h" style="width:25%"></div><div class="card" style="margin:.3rem 0"><div class="line w60"></div></div><div class="card" style="margin:.3rem 0"><div class="line w60"></div></div><div class="card" style="margin:.3rem 0"><div class="line w60"></div></div><span class="tag">FAQ</span></div>
+      <div class="blk dark row" style="justify-content:space-between"><div style="width:60%"><div class="h"></div></div><span class="btn" style="border-color:#ddd;color:#ddd">Get in touch</span></div>
+      <div class="blk dark"><div class="line w40"></div><span class="tag" style="color:#ddd">footer</span></div>
+    </div></div>
+    <div><div class="frame-label">Phone</div>
+    <div class="frame m">
+      <div class="blk row"><span class="logo">LOGO</span><span class="hamb">Menu</span></div>
+      <div class="blk" style="background:var(--g1)"><div class="h big"></div><div class="row"><span class="btn">Access</span><span class="btn">SQL</span><span class="btn">VBA</span></div></div>
+      <div class="blk"><div class="img" style="height:70px"></div><div class="h" style="width:60%"></div><div class="line"></div><div class="line w80"></div><span class="tag">image above text</span></div>
+      <div class="blk"><div class="img" style="height:70px"></div><div class="h" style="width:60%"></div><div class="line"></div></div>
+      <div class="blk" style="background:var(--g1)"><div class="h"></div><div class="line"></div></div>
+      <div class="blk"><div class="card"><div class="line w60"></div></div></div>
+      <div class="blk dark"><div class="line w60"></div></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="page" id="contact">
+  <h2>Contact</h2>
+  <p class="notes">Title band; two columns: form on the left (name, email, phone optional, company optional, "what do you need help with?" dropdown, message, send button, privacy note) and direct details on the right (phone, email, service area, hours, expected reply time). After sending, the form is replaced with a thank-you message. Needs: published contact details and the inbox that receives messages.</p>
+  <div class="frames">
+    <div><div class="frame-label">Desktop</div>
+    <div class="frame">
+      <div class="blk row"><span class="logo">LOGO</span><span class="navs">Home About Services <span class="btn fill">Get in touch</span></span></div>
+      <div class="blk" style="background:var(--g1)"><div class="h big" style="width:35%"></div><div class="line w60"></div></div>
+      <div class="blk col2" style="align-items:start"><div><div class="col2" style="gap:.6rem"><div><div class="lbl"></div><div class="field"></div></div><div><div class="lbl"></div><div class="field"></div></div><div><div class="lbl"></div><div class="field"></div></div><div><div class="lbl"></div><div class="field"></div></div></div><div class="lbl"></div><div class="field"></div><div class="lbl"></div><div class="field tall"></div><span class="btn fill">Send message</span><div class="line w60" style="margin-top:.5rem"></div></div><div class="card" style="background:var(--g1)"><div class="h" style="width:50%"></div><div class="line w60"></div><div class="line w80"></div><div class="line w40"></div><div class="line w60"></div><div class="line"></div></div><span class="tag">form + details</span></div>
+      <div class="blk dark"><div class="line w40"></div><span class="tag" style="color:#ddd">footer</span></div>
+    </div></div>
+    <div><div class="frame-label">Phone</div>
+    <div class="frame m">
+      <div class="blk row"><span class="logo">LOGO</span><span class="hamb">Menu</span></div>
+      <div class="blk" style="background:var(--g1)"><div class="h big"></div></div>
+      <div class="blk"><div class="card" style="background:var(--g1)"><div class="line w60"></div><div class="line w80"></div></div><span class="tag">details first (tap to call)</span></div>
+      <div class="blk"><div class="lbl"></div><div class="field"></div><div class="lbl"></div><div class="field"></div><div class="lbl"></div><div class="field tall"></div><span class="btn fill">Send</span></div>
+      <div class="blk dark"><div class="line w60"></div></div>
+    </div></div>
+  </div>
+</section>
+
+<!-- ================= PRIVACY + 404 ================= -->
+<section class="page" id="privacy">
+  <h2>Privacy and 404</h2>
+  <p class="notes">Both use the shared header and footer. Privacy: title band and a single readable text column (max ~70 characters a line). 404: centred message with a button back to the home page.</p>
+  <div class="frames" style="grid-template-columns:1fr 1fr">
+    <div><div class="frame-label">Privacy</div>
+    <div class="frame">
+      <div class="blk row"><span class="logo">LOGO</span><span class="navs">Home About Services <span class="btn fill">Get in touch</span></span></div>
+      <div class="blk" style="background:var(--g1)"><div class="h big" style="width:30%"></div></div>
+      <div class="blk" style="max-width:70%"><div class="h" style="width:40%"></div><div class="line"></div><div class="line"></div><div class="line w80"></div><div class="h" style="width:40%"></div><div class="line"></div><div class="line w60"></div></div>
+      <div class="blk dark"><div class="line w40"></div></div>
+    </div></div>
+    <div><div class="frame-label">404</div>
+    <div class="frame">
+      <div class="blk row"><span class="logo">LOGO</span><span class="navs">Home About Services <span class="btn fill">Get in touch</span></span></div>
+      <div class="blk" style="text-align:center;padding:2.5rem 1rem"><div class="line w30" style="margin:auto"></div><div class="h big" style="width:55%;margin:.6rem auto"></div><div class="line w40" style="margin:auto"></div><span class="btn fill" style="margin-top:.8rem">Home page</span></div>
+      <div class="blk dark"><div class="line w40"></div></div>
+    </div></div>
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Staging: blocks search engines. Switch to "Allow: /" plus a Sitemap line at go-live (week 8).

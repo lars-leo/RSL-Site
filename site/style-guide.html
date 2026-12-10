@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!--
+  RSL Inc. website - style-guide.html
+  2026-12-10  Original creation: week 3 visual design (colours, fonts, components)
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Style Guide | RSL Inc. website (week 3)</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .sg-swatches { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:1rem; }
+    .sg-swatch { border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; font-size:.85rem; }
+    .sg-swatch div { height:84px; }
+    .sg-swatch p { margin:0; padding:.6rem .75rem; }
+    .sg-swatch code { color:var(--slate-600); }
+    .sg-row { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; margin-bottom:1rem; }
+    .sg-dark { background:var(--navy-900); padding:1.25rem; border-radius:var(--radius); }
+    .sg-type > * { margin-bottom:.75rem; }
+    .sg-type small { display:block; color:var(--slate-600); font-family:var(--font-body); font-size:.8rem; font-weight:400; }
+    table.sg { border-collapse:collapse; width:100%; font-size:.9rem; }
+    table.sg th, table.sg td { border-bottom:1px solid var(--line); padding:.5rem; text-align:left; }
+  </style>
+</head>
+<body>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Contract week 3 &middot; for client approval</span>
+      <h1>RSL Inc. visual style guide</h1>
+      <p class="lead">Colours, fonts and building blocks for the website. The <a href="index.html">home page</a> is the full mockup built from these pieces. The logo shown is a placeholder until the real one arrives.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Personality</h2>
+      <p class="lead" style="max-width:720px">Expert, dependable, plain-spoken. Deep navy says stability and trust; teal says technical and modern; a warm amber accent is reserved for the one thing we want visitors to do: get in touch.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <h2>Colours</h2>
+      <div class="sg-swatches">
+        <div class="sg-swatch"><div style="background:#0f2a44"></div><p><strong>Navy 900</strong><br><code>#0F2A44</code><br>Headings, header bands, footer</p></div>
+        <div class="sg-swatch"><div style="background:#1d4466"></div><p><strong>Navy 700</strong><br><code>#1D4466</code><br>Hero gradient</p></div>
+        <div class="sg-swatch"><div style="background:#0e6b77"></div><p><strong>Teal 700</strong><br><code>#0E6B77</code><br>Links, small labels</p></div>
+        <div class="sg-swatch"><div style="background:#127c8a"></div><p><strong>Teal 600</strong><br><code>#127C8A</code><br>Icons, accents</p></div>
+        <div class="sg-swatch"><div style="background:#e8a33d"></div><p><strong>Amber 500</strong><br><code>#E8A33D</code><br>Primary buttons only</p></div>
+        <div class="sg-swatch"><div style="background:#1c2430"></div><p><strong>Ink</strong><br><code>#1C2430</code><br>Body text</p></div>
+        <div class="sg-swatch"><div style="background:#4a5766"></div><p><strong>Slate 600</strong><br><code>#4A5766</code><br>Secondary text</p></div>
+        <div class="sg-swatch"><div style="background:#f6f8fa;border-bottom:1px solid var(--line)"></div><p><strong>Surface</strong><br><code>#F6F8FA</code><br>Alternate section background</p></div>
+      </div>
+      <p style="margin-top:1rem;color:var(--slate-600)">Every text and background pairing used on the site meets WCAG AA contrast (4.5:1 or better). Body text on white is 15.6:1.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Typography</h2>
+      <p>Headings: <strong>Source Serif 4</strong> (semibold). Body and interface: <strong>Inter</strong>. Both are free Google Fonts, with Georgia and the system font as fallbacks.</p>
+      <div class="sg-type">
+        <h1>Databases that keep your business running. <small>H1 &middot; Source Serif 4 600 &middot; 49px desktop, 35px phone</small></h1>
+        <h2>From a single form fix to a full SQL Server move. <small>H2 &middot; Source Serif 4 600 &middot; 31px</small></h2>
+        <h3>Custom Access databases <small>H3 &middot; Inter 600 &middot; 20px</small></h3>
+        <p class="lead">Lead paragraph introduces a section in a slightly larger, softer voice. <small>Lead &middot; Inter 400 &middot; 20px &middot; Slate 600</small></p>
+        <p>Body copy is set in Inter at 16px with a 1.6 line height for comfortable reading on any screen, and a <a href="#">text link</a> looks like this. <small>Body &middot; Inter 400 &middot; 16px &middot; Ink</small></p>
+        <span class="eyebrow">Eyebrow label</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <h2>Buttons</h2>
+      <div class="sg-row">
+        <a class="btn btn--primary" href="#">Primary: Get in touch</a>
+        <a class="btn btn--outline" href="#">Outline: secondary action</a>
+      </div>
+      <div class="sg-row sg-dark">
+        <a class="btn btn--primary" href="#">Primary on dark</a>
+        <a class="btn btn--secondary" href="#">Secondary on dark</a>
+      </div>
+      <p style="color:var(--slate-600)">One amber button per screen, for the main action. Keyboard focus shows an amber outline on every link and button.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Components</h2>
+      <div class="cards" style="margin-bottom:2rem">
+        <article class="card">
+          <div class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+          <h3>Service card</h3>
+          <p>Icon, title, two-line description and a text link to the detail page.</p>
+          <a href="#">Learn more &rarr;</a>
+        </article>
+        <div>
+          <h3>Checklist</h3>
+          <ul class="checklist"><li>Benefit-led bullet</li><li>Short and scannable</li><li>Teal check marker</li></ul>
+        </div>
+        <div>
+          <h3>Placeholder marker</h3>
+          <p class="placeholder" style="padding:.5rem">Dashed amber outline marks content still waiting on the client. It is removed before launch.</p>
+        </div>
+      </div>
+      <h3>Spacing and layout</h3>
+      <table class="sg">
+        <tr><th>Token</th><th>Value</th><th>Use</th></tr>
+        <tr><td>Content width</td><td>1140px max</td><td>All sections</td></tr>
+        <tr><td>Section padding</td><td>96px top/bottom (64px on phones for the hero)</td><td>Separates sections</td></tr>
+        <tr><td>Grid gap</td><td>24px</td><td>Cards, columns</td></tr>
+        <tr><td>Corner radius</td><td>8px (12px on large panels)</td><td>Cards, buttons, images</td></tr>
+        <tr><td>Breakpoints</td><td>820px (menu collapses), 900px (columns stack), 560px</td><td>Phone and tablet layouts</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <h2>Logo</h2>
+      <div class="sg-row">
+        <img src="assets/img/logo-placeholder.svg" alt="Placeholder logo" width="200" height="48" style="background:#fff;padding:1rem;border-radius:8px">
+        <img src="assets/img/logo-placeholder-light.svg" alt="Placeholder logo, light version" width="200" height="48" style="background:var(--navy-900);padding:1rem;border-radius:8px">
+      </div>
+      <p style="color:var(--slate-600)"><strong>Placeholder.</strong> Will be replaced with RSL Inc.'s real logo (vector file requested). If the real logo has its own colours, the palette above will be adjusted to match.</p>
+    </div>
+  </section>
+</body>
+</html>
