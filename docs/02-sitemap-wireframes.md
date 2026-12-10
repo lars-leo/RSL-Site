@@ -30,6 +30,6 @@ Footer on every page: logo and one-line summary, site links, contact details, co
 
 ## Decisions for the client
 
-1. Is RSL DataLink a section of Services (current plan) or its own page?
+1. Is RSL DataLink a section of Services (current plan) or its own page? Client copy received 2026-12-10: `docs/content/rsl-datalink.md`. It is long enough (six tool areas plus benefits) to fill a page of its own if the client wants one.
 2. Are testimonials available? If not, the testimonial blocks are replaced with a short list of industries served.
 3. Contact form topics: proposed "New database", "Fix or speed up an existing database", "Move to SQL Server", "RSL DataLink", "Something else".
