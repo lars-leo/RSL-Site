@@ -44,4 +44,4 @@ linked-table relinking, modal-dialog watchdogs, and system-table permission hint
 
 ---
 
-**RSL DataLink — turn "I wish I could just ask the database" into a one-line request.**
+**RSL DataLink — Bridging the Gap between the world of AI and Legacy systems.**
