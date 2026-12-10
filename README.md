@@ -15,6 +15,7 @@ Website for Richard S. Leonard Inc. (RSL Inc.), built under the webmaster contra
 | `docs/02-sitemap-wireframes.md` | Week 2 notes |
 | `docs/03-visual-design.md` | Week 3 notes and approval checklist |
 | `docs/mockups/` | Home page screenshots, desktop and phone |
+| `docs/content/` | Client-supplied copy, ready to drop into pages (e.g. `rsl-datalink.md`) |
 | `.github/workflows/pages.yml` | Deploys `site/` to GitHub Pages on every push to `main` |
 
 ## Preview locally
