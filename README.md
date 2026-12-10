@@ -1,3 +1,36 @@
 # RSL Inc. website
 
-Website for Richard S. Leonard Inc. (RSL Inc.), built under the webmaster contract.
+Website for Richard S. Leonard Inc. (RSL Inc.), built under the webmaster contract
+(schedule: `Webmaster Contract – Schedule & Payment Chart.xlsx`, final delivery 2027-01-19).
+
+## Layout
+
+| Path | What it is |
+|------|------------|
+| `site/` | The website itself: plain HTML, CSS and a little JavaScript. No build step. |
+| `site/wireframes.html` | Week 2: sitemap and wireframes for every page |
+| `site/style-guide.html` | Week 3: colours, fonts and components |
+| `site/index.html` | Week 4: home page (also the full visual mockup) |
+| `docs/01-kickoff.md` | Week 1: scope, page list and what is still needed from the client |
+| `docs/02-sitemap-wireframes.md` | Week 2 notes |
+| `docs/03-visual-design.md` | Week 3 notes and approval checklist |
+| `docs/mockups/` | Home page screenshots, desktop and phone |
+| `.github/workflows/pages.yml` | Deploys `site/` to GitHub Pages on every push to `main` |
+
+## Preview locally
+
+Open `site/index.html` in a browser, or run `python -m http.server -d site 8000` and visit
+http://localhost:8000.
+
+## Staging
+
+GitHub Pages, deployed automatically from `main`:
+https://lars-leo.github.io/RSL-Site/
+
+One-time setup: repository **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+## Placeholders
+
+Anything still waiting on the client is wrapped in a dashed amber outline (`.placeholder`) and
+listed in `docs/01-kickoff.md` section 6. Search for `placeholder` and `[` to find them all.
+Remove the staging banner and `noindex` tags at go-live.
