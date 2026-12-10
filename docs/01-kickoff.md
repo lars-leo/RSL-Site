@@ -86,6 +86,7 @@ Placeholders are used everywhere until these arrive. Each item blocks the week s
 
 ### Copy (text)
 - [ ] Confirm the services list in section 1 and any services to add or remove. *(week 5)*
+- [x] RSL DataLink product copy — received 2026-12-10, see `docs/content/rsl-datalink.md`. *(week 5)*
 - [ ] Company story / history for About: founding year, experience, notable work. *(week 5)*
 - [ ] Short bio for Richard S. Leonard. *(week 5)*
 - [ ] 2–3 client testimonials, with permission to publish names (or first name + industry). *(week 5)*
