@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><defs>
+<linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#f2f5f8"/><stop offset="0.55" stop-color="#b9c3cd"/><stop offset="1" stop-color="#7d8a97"/>
+</linearGradient>
+<linearGradient id="silverH" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7d8a97"/><stop offset="0.35" stop-color="#f2f5f8"/><stop offset="1" stop-color="#b9c3cd"/>
+</linearGradient>
+<linearGradient id="span" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#b9c3cd"/><stop offset="0.5" stop-color="#19c3d6"/><stop offset="1" stop-color="#3ee08a"/>
+</linearGradient>
+<linearGradient id="ai" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#22e4f0"/><stop offset="1" stop-color="#3ee08a"/>
+</linearGradient>
+<radialGradient id="bg" cx="0.5" cy="0.38" r="0.7">
+  <stop offset="0" stop-color="#12324f"/><stop offset="0.6" stop-color="#0b2238"/><stop offset="1" stop-color="#06121f"/>
+</radialGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#22e4f0" stop-opacity="0.55"/><stop offset="1" stop-color="#22e4f0" stop-opacity="0"/>
+</radialGradient>
+<filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs><rect x="0" y="0" width="256" height="256" rx="56" fill="url(#bg)"/>
+<rect x="80" y="170" width="130" height="14" rx="7" fill="url(#span)"/>
+<path d="M106 176 Q150 96 194 176" fill="none" stroke="url(#span)" stroke-width="14" stroke-linecap="round"/>
+<path d="M24 64 L24 192 A40 13 0 0 0 104 192 L104 64 Z" fill="url(#silverH)"/>
+<path d="M24 128 A40 13 0 0 0 104 128" fill="none" stroke="#0b2238" stroke-width="9"/>
+<ellipse cx="64" cy="64" rx="40" ry="13" fill="#f2f5f8"/>
+<line x1="188" y1="92" x2="188.0" y2="52.0" stroke="url(#ai)" stroke-width="10"/>
+<circle cx="188.0" cy="52.0" r="14" fill="url(#ai)"/>
+<line x1="188" y1="92" x2="222.6" y2="112.0" stroke="url(#ai)" stroke-width="10"/>
+<circle cx="222.6" cy="112.0" r="14" fill="url(#ai)"/>
+<line x1="188" y1="92" x2="153.4" y2="112.0" stroke="url(#ai)" stroke-width="10"/>
+<circle cx="153.4" cy="112.0" r="14" fill="url(#ai)"/>
+<circle cx="188" cy="92" r="25" fill="url(#ai)"/>
+<circle cx="188" cy="92" r="10" fill="#0b2238"/></svg>
