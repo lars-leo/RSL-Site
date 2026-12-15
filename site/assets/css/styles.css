@@ -1,6 +1,7 @@
 /* ============================================================
    RSL Inc. website - styles.css
    ------------------------------------------------------------
+   2026-12-15  Header: DataLink small mark + .brand__name wordmark; add .footer-logo
    2026-12-15  Add .product-logo for the RSL DataLink logo on the home page
    2026-12-10  Original creation: design tokens, layout, home page components
    ============================================================ */
@@ -137,7 +138,11 @@ a:hover { color: var(--navy-900); }
   min-height: 72px; gap: var(--space-4);
 }
 .brand { display: flex; align-items: center; gap: var(--space-2); text-decoration: none; }
-.brand img { height: 40px; width: auto; }
+.brand img { height: 44px; width: auto; }
+.brand__name { font-family: Inter, system-ui, sans-serif; font-weight: 500; font-size: 1.35rem; letter-spacing: -0.01em; color: #0b2238; white-space: nowrap; }
+.brand__name b { font-weight: 800; }
+.brand__name span { color: #19c3d6; }
+.footer-logo { display: block; width: 240px; max-width: 100%; height: auto; border-radius: 8px; }
 .nav ul { list-style: none; display: flex; gap: var(--space-4); margin: 0; padding: 0; align-items: center; }
 .nav a { color: var(--ink); text-decoration: none; font-weight: 500; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--teal-700); }
