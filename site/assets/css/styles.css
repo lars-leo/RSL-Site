@@ -1,6 +1,8 @@
 /* ============================================================
    RSL Inc. website - styles.css
    ------------------------------------------------------------
+   2026-12-15  Replace amber accent with DataLink mint (#3EE08A) + cyan placeholders for a modern look;
+               primary buttons green on light backgrounds, mint on dark
    2026-12-15  Retheme to Houston Airports green: navy/teal tokens replaced by green-*;
                focus ring contrast fix; About + Services page components
    2026-12-15  Header: DataLink small mark + .brand__name wordmark; add .footer-logo
@@ -16,8 +18,9 @@
   --green-700: #3d5936;   /* Houston Airports green (fly2houston.com) */
   --green-600: #4e7244;
   --green-100: #e5f3e2;   /* Houston Airports green tint */
-  --amber-500: #e8a33d;
-  --amber-600: #cf8a22;
+  --mint-400: #3ee08a;    /* RSL DataLink logo green: accent on dark backgrounds */
+  --mint-300: #7beaab;
+  --cyan-600: #0891b2;    /* staging placeholders only */
   --ink: #1c241e;
   --slate-600: #4a5766;
   --line: #d9e0e7;
@@ -74,7 +77,7 @@ p { margin: 0 0 var(--space-3); }
 a { color: var(--green-700); text-underline-offset: 3px; }
 a:hover { color: var(--green-900); }
 :focus-visible { outline: 3px solid var(--green-700); outline-offset: 2px; }
-.hero :focus-visible, .cta :focus-visible, .page-hero--dark :focus-visible, .site-footer :focus-visible { outline-color: var(--amber-500); }
+.hero :focus-visible, .cta :focus-visible, .page-hero--dark :focus-visible, .site-footer :focus-visible { outline-color: var(--mint-400); }
 
 .container { width: min(100% - 2.5rem, var(--max)); margin-inline: auto; }
 .section { padding-block: var(--space-7); }
@@ -92,22 +95,22 @@ a:hover { color: var(--green-900); }
 .lead { font-size: var(--step-1); color: var(--slate-600); }
 .skip-link {
   position: absolute; left: -999px; top: 0;
-  background: var(--amber-500); color: var(--green-900); padding: var(--space-2) var(--space-3);
+  background: var(--green-700); color: var(--white); padding: var(--space-2) var(--space-3);
 }
 .skip-link:focus { left: var(--space-3); z-index: 100; }
 
 /* Placeholder marker: anything still waiting on client content */
 .placeholder {
-  outline: 2px dashed var(--amber-500);
+  outline: 2px dashed var(--cyan-600);
   outline-offset: 3px;
 }
 .placeholder-note {
   display: inline-block;
   font-size: 0.75rem;
   font-weight: 600;
-  background: #fff4e0;
-  color: #7a4a00;
-  border: 1px solid var(--amber-500);
+  background: #e0f7fa;
+  color: #0b4a52;
+  border: 1px solid var(--cyan-600);
   border-radius: 999px;
   padding: 0 0.6rem;
   margin-bottom: var(--space-2);
@@ -123,8 +126,10 @@ a:hover { color: var(--green-900); }
   text-decoration: none;
   transition: background-color .15s, color .15s, border-color .15s;
 }
-.btn--primary { background: var(--amber-500); color: var(--green-900); }
-.btn--primary:hover { background: var(--amber-600); color: var(--green-900); }
+.btn--primary { background: var(--green-700); color: var(--white); }
+.btn--primary:hover { background: var(--green-900); color: var(--white); }
+.hero .btn--primary, .cta .btn--primary, .page-hero--dark .btn--primary { background: var(--mint-400); color: var(--green-900); }
+.hero .btn--primary:hover, .cta .btn--primary:hover, .page-hero--dark .btn--primary:hover { background: var(--mint-300); color: var(--green-900); }
 .btn--secondary { border-color: currentColor; color: var(--white); }
 .btn--secondary:hover { background: var(--white); color: var(--green-900); }
 .btn--outline { border-color: var(--green-900); color: var(--green-900); }
@@ -150,7 +155,8 @@ a:hover { color: var(--green-900); }
 .nav a { color: var(--ink); text-decoration: none; font-weight: 500; }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--green-700); }
 .nav a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--green-600); }
-.nav .btn { color: var(--green-900); padding: 0.55rem 1.1rem; }
+.nav .btn { color: var(--white); padding: 0.55rem 1.1rem; }
+.nav .btn:hover { color: var(--white); }
 .nav-toggle {
   display: none;
   background: none; border: 1px solid var(--line); border-radius: var(--radius);
@@ -356,8 +362,8 @@ code { font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-siz
 
 /* ---------- Staging banner ---------- */
 .staging-banner {
-  background: #fff4e0; color: #7a4a00; text-align: center;
-  font-size: 0.8rem; font-weight: 600; padding: 0.35rem 1rem; border-bottom: 1px solid var(--amber-500);
+  background: #e0f7fa; color: #0b4a52; text-align: center;
+  font-size: 0.8rem; font-weight: 600; padding: 0.35rem 1rem; border-bottom: 1px solid var(--cyan-600);
 }
 
 @media (prefers-reduced-motion: reduce) {
