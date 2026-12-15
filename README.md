@@ -35,3 +35,9 @@ One-time setup: repository **Settings → Pages → Build and deployment → Sou
 Anything still waiting on the client is wrapped in a dashed amber outline (`.placeholder`) and
 listed in `docs/01-kickoff.md` section 6. Search for `placeholder` and `[` to find them all.
 Remove the staging banner and `noindex` tags at go-live.
+
+## Changing the CSS or JS
+
+Browsers cache `styles.css` and `main.js` for a while, so visitors can see old colours after a deploy.
+Every page links them with a version tag (`styles.css?v=2026-12-15c`). When you change either file,
+change the tag in every `site/*.html` page to a new value (for example today's date) so browsers fetch the new file.

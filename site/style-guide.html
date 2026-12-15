@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <!--
   RSL Inc. website - style-guide.html
+  2026-12-15  Version stylesheet link so browsers fetch the updated CSS after each change
+  2026-12-15  Accent mint replaced by crisp off-white; soft white backgrounds
   2026-12-15  Accent amber replaced by mint; placeholders cyan
   2026-12-15  Palette updated to Houston Airports green theme
   2026-12-15  Replace placeholder RSL Inc. logo and favicon with the RSL DataLink logo set
@@ -17,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=2026-12-15d">
   <style>
     .sg-swatches { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:1rem; }
     .sg-swatch { border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; font-size:.85rem; }
@@ -44,7 +46,7 @@
   <section class="section">
     <div class="container">
       <h2>Personality</h2>
-      <p class="lead" style="max-width:720px">Expert, dependable, plain-spoken. Houston Airports green gives the steady, public-sector feel of a trusted government partner; a bright mint accent, taken from the RSL DataLink logo, adds a modern, technical edge and marks the one thing we want visitors to do: get in touch.</p>
+      <p class="lead" style="max-width:720px">Expert, dependable, plain-spoken. Houston Airports green gives the steady, public-sector feel of a trusted government partner; crisp off-white keeps it clean and modern, and marks the one thing we want visitors to do on dark bands: get in touch.</p>
     </div>
   </section>
 
@@ -57,10 +59,11 @@
         <div class="sg-swatch"><div style="background:#3d5936"></div><p><strong>Green 700 (Houston Airports)</strong><br><code>#3D5936</code><br>Links, labels, focus ring</p></div>
         <div class="sg-swatch"><div style="background:#4e7244"></div><p><strong>Green 600</strong><br><code>#4E7244</code><br>Icons, accents</p></div>
         <div class="sg-swatch"><div style="background:#e5f3e2"></div><p><strong>Green 100 (Houston Airports)</strong><br><code>#E5F3E2</code><br>Icon tiles, callouts</p></div>
-        <div class="sg-swatch"><div style="background:#3ee08a"></div><p><strong>Mint 400</strong><br><code>#3EE08A</code><br>Primary buttons on dark bands (from the DataLink logo)</p></div>
+        <div class="sg-swatch"><div style="background:#f5f3ec;border-bottom:1px solid var(--line)"></div><p><strong>Cream</strong><br><code>#F5F3EC</code><br>Primary buttons and focus ring on dark bands</p></div>
+        <div class="sg-swatch"><div style="background:#fbfaf7;border-bottom:1px solid var(--line)"></div><p><strong>Paper</strong><br><code>#FBFAF7</code><br>Page and header background</p></div>
         <div class="sg-swatch"><div style="background:#1c241e"></div><p><strong>Ink</strong><br><code>#1C241E</code><br>Body text</p></div>
         <div class="sg-swatch"><div style="background:#4a5766"></div><p><strong>Slate 600</strong><br><code>#4A5766</code><br>Secondary text</p></div>
-        <div class="sg-swatch"><div style="background:#f6f8fa;border-bottom:1px solid var(--line)"></div><p><strong>Surface</strong><br><code>#F6F8FA</code><br>Alternate section background</p></div>
+        <div class="sg-swatch"><div style="background:#f3f2ec;border-bottom:1px solid var(--line)"></div><p><strong>Surface</strong><br><code>#F3F2EC</code><br>Alternate section background</p></div>
       </div>
       <p style="margin-top:1rem;color:var(--slate-600)">Every text and background pairing used on the site meets WCAG AA contrast (4.5:1 or better). Body text on white is 15.9:1; Green 700 links on white are 7.8:1.</p>
     </div>
@@ -92,7 +95,7 @@
         <a class="btn btn--primary" href="#">Primary on dark</a>
         <a class="btn btn--secondary" href="#">Secondary on dark</a>
       </div>
-      <p style="color:var(--slate-600)">One primary button per screen, for the main action: Green 700 on light backgrounds, Mint 400 on dark bands. Keyboard focus shows a green outline (mint on dark bands) on every link and button.</p>
+      <p style="color:var(--slate-600)">One primary button per screen, for the main action: Green 700 on light backgrounds, Cream on dark bands. Keyboard focus shows a green outline (cream on dark bands) on every link and button.</p>
     </div>
   </section>
 
