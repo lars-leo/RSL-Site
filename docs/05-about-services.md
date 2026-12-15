@@ -33,7 +33,7 @@ and licensing, requirements.
 8. Turnaround time for an assessment.
 9. Pricing: fixed fee, starting price, or "quote on request"?
 10. Deliverable format: written PDF report, walkthrough call, both?
-11. Does Richard need remote access, or will he accept a copy of the database? (Affects the wording on data handling.)
+11. Does Richard need remote access, or is a copy of the database enough? (Affects the wording on data handling.)
 
 ### RSL DataLink for consultants
 12. Pricing model: per seat, per year, per client site? Is there a trial, and how long?
