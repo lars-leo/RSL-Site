@@ -18,6 +18,10 @@ so these are matched from the live site. The RSL DataLink logo keeps its own nav
 Primary buttons are now Green 700 with white text on light backgrounds and Mint 400 (the green from the
 DataLink logo) with Green 900 text on dark bands. Staging placeholders use a dashed cyan outline.
 
+**Revised again 2026-12-15** (Lars): "crisp off-white / soft white". Mint is replaced by Cream `#F5F3EC` for
+buttons and the focus ring on dark bands; the page and header use Paper `#FBFAF7` and alternate sections
+Surface `#F3F2EC`. Cards stay pure white so they stand out.
+
 | Name | Hex | Use |
 |------|-----|-----|
 | Green 900 | `#1E3320` | Headings, dark bands, footer |
@@ -25,14 +29,15 @@ DataLink logo) with Green 900 text on dark bands. Staging placeholders use a das
 | Green 700 | `#3D5936` | Houston Airports green: links, labels, keyboard focus ring |
 | Green 600 | `#4E7244` | Icons, accents, check markers |
 | Green 100 | `#E5F3E2` | Houston Airports tint: icon tiles, callouts |
-| Mint 400 | `#3EE08A` | Primary buttons and focus ring on dark bands (from the DataLink logo) |
+| Cream | `#F5F3EC` | Primary buttons and focus ring on dark bands |
+| Paper | `#FBFAF7` | Page and header background |
 | Cyan 600 | `#0891B2` | Staging placeholder outlines only (removed at launch) |
 | Ink | `#1C241E` | Body text |
 | Slate 600 | `#4A5766` | Secondary text |
-| Surface | `#F6F8FA` | Alternate section background |
+| Surface | `#F3F2EC` | Alternate section background |
 
 All text/background pairs used meet WCAG AA contrast: body text on white 15.9:1, Green 700 links on
-white 7.8:1 and on the tint 6.8:1, Green 700 buttons with white text 7.8:1, Mint 400 buttons with Green 900 text 7.9:1.
+white 7.8:1 and on the tint 6.8:1, Green 700 buttons with white text 7.8:1, Cream buttons with Green 900 text 12.2:1.
 The previous palette (Navy 900 `#0F2A44`, Navy 700 `#1D4466`, Teal 700 `#0E6B77`, Teal 600 `#127C8A`)
 is kept in git history.
 
