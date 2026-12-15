@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <!--
   RSL Inc. website - about.html
+  2026-12-15  Week 5: full About page draft (green theme; placeholders for bio, photo, facts)
   2026-12-15  Replace placeholder RSL Inc. logo and favicon with the RSL DataLink logo set
   2026-12-10  Original creation: placeholder until Week 5 (Dec 22)
 -->
@@ -8,8 +9,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About RSL Inc. | Database Solutions</title>
-  <meta name="description" content="RSL Inc. builds, repairs and modernizes Microsoft Access and SQL Server databases, VBA automation, and AI-assisted database tools for growing businesses.">
+  <title>About | RSL Inc. and RSL DataLink</title>
+  <meta name="description" content="RSL Inc. is the software engineering practice of Richard S. Leonard: Microsoft Access, VBA and SQL Server work, legacy system reviews, and RSL DataLink, the bridge between AI and legacy databases.">
   <meta property="og:title" content="RSL Inc. | Database Solutions">
   <meta property="og:description" content="Custom Microsoft Access and SQL Server databases that keep your business running.">
   <meta property="og:type" content="website">
@@ -43,16 +44,102 @@
   </header>
 
   <main id="main">
-    <section class="page-hero">
+    <section class="page-hero page-hero--dark">
       <div class="container">
-        <span class="placeholder-note">Coming Week 5 (Dec 22)</span>
-        <h1>About RSL Inc.</h1>
-        <p class="lead">The company story, Richard S. Leonard's background and experience.</p>
+        <span class="eyebrow">About RSL Inc.</span>
+        <h1>Bridging the gap between modern AI and legacy systems.</h1>
+        <p class="lead">RSL Inc. is the software engineering practice of Richard S. Leonard. We keep the Microsoft Access and SQL Server systems that businesses still run on working, and we build the tools that let AI work with them safely.</p>
       </div>
     </section>
-    <section class="section">
+
+    <!-- Who we are -->
+    <section class="section" aria-labelledby="who-title">
+      <div class="container two-col two-col--wide-left">
+        <div class="prose">
+          <span class="eyebrow">Who we are</span>
+          <h2 id="who-title">One engineer, hands on every line.</h2>
+          <p>Richard S. Leonard Inc. is a one-person company by design. When you work with RSL, the engineer who reads your code is the engineer who answers your call, writes the findings and makes the fix. Nothing is handed off to a junior team.</p>
+          <p class="placeholder">Richard has worked with Microsoft Access, VBA and SQL Server since <strong>[year]</strong>, across <strong>[industries, for example manufacturing, membership organizations, finance]</strong>. <strong>[One or two sentences on background: education, past roles, notable systems.]</strong></p>
+          <p>That experience is the reason RSL DataLink exists. It started as the tool Richard built for day-to-day client work, so that Claude could read and edit live Access databases the way an experienced developer does. It is now offered to other consultants who do the same kind of work.</p>
+        </div>
+        <div>
+          <div class="photo-slot placeholder" role="img" aria-label="Placeholder for a photo of Richard S. Leonard">[Photo of Richard S. Leonard]</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The problem -->
+    <section class="section section--alt" aria-labelledby="problem-title">
       <div class="container">
-        <p>This page is scheduled for Week 5 (Dec 22). In the meantime, <a href="index.html">return to the home page</a>.</p>
+        <div class="section__intro">
+          <span class="eyebrow">What we do best</span>
+          <h2 id="problem-title">The developer is long gone. The documentation never existed.</h2>
+          <p class="lead">It is the most common story we hear. A database built years ago runs a critical part of the business, and nobody left knows how it works.</p>
+        </div>
+        <div class="feature-grid">
+          <div>
+            <h3>We examine it</h3>
+            <p>Richard reads the tables, queries, forms, reports, linked tables, references and every VBA module, without changing anything.</p>
+          </div>
+          <div>
+            <h3>We explain it</h3>
+            <p>You get written feedback in plain language: what the system does, how the pieces connect, where the risks are and what is worth fixing first.</p>
+          </div>
+          <div>
+            <h3>You decide what is next</h3>
+            <p>Keep it, repair it, move the data to SQL Server or replace it. The findings are yours either way, and they are useful to whoever does the work.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI + legacy -->
+    <section class="section" aria-labelledby="ai-title">
+      <div class="container two-col">
+        <div class="prose">
+          <span class="eyebrow">Why AI, and why now</span>
+          <h2 id="ai-title">AI assistants are powerful. Legacy databases are where the work is.</h2>
+          <p>Most AI tools are built for modern web stacks. Meanwhile, a large share of real business data still lives in <code>.accdb</code> and <code>.mdb</code> files, VBA modules and ODBC-linked SQL Server tables that those tools cannot see.</p>
+          <p>RSL DataLink closes that gap. It lets Claude talk to Access the way Access expects to be talked to, through COM and DAO, with the edge cases that trip up generic tools already handled.</p>
+          <p><a href="services.html#datalink">Read more about RSL DataLink</a></p>
+        </div>
+        <div class="callout">
+          <h3>How we work</h3>
+          <ul class="checklist">
+            <li>Look first. Assessments start read-only.</li>
+            <li>A backup is taken before every change.</li>
+            <li>Work is delivered in stages you can test.</li>
+            <li>Findings are written in plain language, not jargon.</li>
+            <li>Every code change is logged in the module it touches.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credentials placeholder -->
+    <section class="section section--alt" aria-labelledby="facts-title">
+      <div class="container">
+        <div class="section__intro">
+          <span class="eyebrow">At a glance</span>
+          <h2 id="facts-title">RSL Inc. in brief</h2>
+        </div>
+        <ul class="cards placeholder" style="list-style:none;padding:0;margin:0">
+          <li class="card"><h3>Based in</h3><p>[City], Nevada. Remote work for clients anywhere.</p></li>
+          <li class="card"><h3>Experience</h3><p>[Number] years with Access, VBA and SQL Server.</p></li>
+          <li class="card"><h3>Systems reviewed</h3><p>[Number or examples of systems examined and repaired.]</p></li>
+          <li class="card"><h3>Certifications</h3><p>[Any Microsoft certifications or memberships, or remove this card.]</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta__inner">
+        <div>
+          <h2 id="cta-title">Inherited a database nobody can explain?</h2>
+          <p>Tell us what it does for your business. We will tell you what is inside it.</p>
+        </div>
+        <a class="btn btn--primary" href="contact.html">Get in touch</a>
       </div>
     </section>
   </main>

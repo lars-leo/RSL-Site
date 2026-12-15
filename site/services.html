@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <!--
   RSL Inc. website - services.html
+  2026-12-15  Week 5: full Services page draft (assessment, build services, RSL DataLink, consultants, Access details)
   2026-12-15  Replace placeholder RSL Inc. logo and favicon with the RSL DataLink logo set
   2026-12-10  Original creation: placeholder until Week 5 (Dec 22)
 -->
@@ -8,8 +9,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Services | RSL Inc.</title>
-  <meta name="description" content="RSL Inc. builds, repairs and modernizes Microsoft Access and SQL Server databases, VBA automation, and AI-assisted database tools for growing businesses.">
+  <title>Services and RSL DataLink | RSL Inc.</title>
+  <meta name="description" content="Legacy Access system assessments, custom Access databases, SQL Server upgrades, VBA repair, and RSL DataLink: an MCP server that connects Claude to Access and SQL Server, for consultants.">
   <meta property="og:title" content="RSL Inc. | Database Solutions">
   <meta property="og:description" content="Custom Microsoft Access and SQL Server databases that keep your business running.">
   <meta property="og:type" content="website">
@@ -43,16 +44,244 @@
   </header>
 
   <main id="main">
-    <section class="page-hero">
+    <section class="page-hero page-hero--dark">
       <div class="container">
-        <span class="placeholder-note">Coming Week 5 (Dec 22)</span>
-        <h1>Services</h1>
-        <p class="lead">Custom Access databases, SQL Server upgrades, VBA repair and automation, support, and RSL DataLink.</p>
+        <span class="eyebrow">Services</span>
+        <h1>From a legacy system review to a full SQL Server move.</h1>
+        <p class="lead">Hands-on Microsoft Access, VBA and SQL Server work for businesses, and RSL DataLink for the consultants who do that work.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="contact.html">Talk about your database</a>
+          <a class="btn btn--secondary" href="#datalink">RSL DataLink for consultants</a>
+        </div>
       </div>
     </section>
-    <section class="section">
+
+    <!-- Jump links -->
+    <section class="trust" aria-label="On this page">
       <div class="container">
-        <p>This page is scheduled for Week 5 (Dec 22). In the meantime, <a href="index.html">return to the home page</a>.</p>
+        <ul>
+          <li><a href="#assessment">Legacy system assessment</a></li>
+          <li><a href="#build">Databases &amp; upgrades</a></li>
+          <li><a href="#datalink">RSL DataLink</a></li>
+          <li><a href="#consultants">For consultants</a></li>
+          <li><a href="#access-details">Access details</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Services for businesses -->
+    <section class="section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section__intro">
+          <span class="eyebrow">For businesses</span>
+          <h2 id="services-title">What we do for you</h2>
+        </div>
+        <div class="service-list">
+          <article class="service-row service" id="assessment">
+            <div>
+              <span class="card__tag">Start here</span>
+              <h3>Legacy system assessment</h3>
+            </div>
+            <div>
+              <p>For the database whose developer is long gone and left no documentation. Richard examines the whole system, read-only, and gives you written feedback you can act on.</p>
+              <ul class="checklist">
+                <li>Inventory of tables, linked tables, queries, forms, reports, macros and VBA modules</li>
+                <li>How the pieces connect, and which business rules live in code</li>
+                <li>Broken references, fragile links, security and data-integrity risks</li>
+                <li>A prioritized list: what to keep, what to fix, what to migrate</li>
+              </ul>
+              <p class="placeholder" style="margin-top:var(--space-3)">[Turnaround, for example 5 business days] &middot; [Fixed fee or starting price] &middot; [Deliverable format, for example PDF report plus a walkthrough call]</p>
+            </div>
+          </article>
+
+          <article class="service-row service" id="build">
+            <div><h3>Custom Access databases</h3></div>
+            <div>
+              <p>New Access applications built for the way your team actually works: forms people can use without training, reports that answer real questions, and VBA written to a consistent house style with error handling in every procedure.</p>
+            </div>
+          </article>
+
+          <article class="service-row service" id="sql-server">
+            <div><h3>SQL Server upgrades</h3></div>
+            <div>
+              <p>When an Access back end runs out of room, we move the data to SQL Server or Azure SQL and keep the Access front end your staff already know. Linked tables are relinked, recordsets are updated for ODBC, and nothing changes on the screen except speed.</p>
+            </div>
+          </article>
+
+          <article class="service-row service" id="vba">
+            <div><h3>VBA repair &amp; automation</h3></div>
+            <div>
+              <p>Fixing code that fails to compile, broken references after an Office upgrade, slow forms, and the manual steps your team repeats every week that a few lines of VBA could do for them.</p>
+            </div>
+          </article>
+
+          <article class="service-row service" id="support">
+            <div><h3>Support &amp; maintenance</h3></div>
+            <div>
+              <p>Ongoing help after the work is done: compact and repair schedules, backups, small changes, and someone to call who already knows your system.</p>
+              <p class="placeholder">[Support terms: hourly, monthly retainer or block of hours]</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSL DataLink (client-approved copy: docs/content/rsl-datalink.md) -->
+    <section class="section section--alt service" id="datalink" aria-labelledby="datalink-title">
+      <div class="container">
+        <img class="product-logo" src="assets/img/rsl-datalink/svg/RSL_DataLink_horizontal_light_SQL.svg" alt="RSL DataLink" width="1600" height="400">
+        <span class="eyebrow">Our product</span>
+        <h2 id="datalink-title">RSL DataLink</h2>
+        <div class="two-col two-col--wide-left">
+          <div class="prose client-copy">
+            <p class="lead"><strong>The missing bridge between AI assistants and your Microsoft Access + SQL Server stack.</strong></p>
+            <p>RSL DataLink is a Model Context Protocol (MCP) server that gives Claude &mdash; in Claude Desktop, Claude Code, or VS Code &mdash; safe, first-class access to the databases real businesses still run on. No more copy-pasting schemas, hand-writing queries, or babysitting the VBA editor. You describe the outcome; Claude does the work directly against your live <code>.accdb</code>, <code>.mdb</code>, and SQL Server databases.</p>
+            <p>Built to run in-process with 32-bit Office, it talks to Access the way Access expects to be talked to &mdash; through COM and DAO, with the hard-won edge cases already handled: cold-launch fallbacks, linked-table relinking, modal-dialog watchdogs, and system-table permission hints.</p>
+          </div>
+          <div class="callout">
+            <h3>Why it matters</h3>
+            <ul class="checklist">
+              <li><strong>Meets you where your data already lives</strong> &mdash; no migration, no rewrite.</li>
+              <li><strong>Production-aware</strong> &mdash; a read-only mode and a licensing gate keep writes deliberate.</li>
+              <li><strong>Battle-tested</strong> &mdash; every tool error carries a plain-language hint that tells Claude (and you) exactly what to do next.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 style="margin-top:var(--space-5)">What it does &mdash; 60 tools across six areas</h3>
+        <div class="feature-grid">
+          <div><h3>Data &amp; SQL</h3><p>Query and modify Access and SQL Server, sample tables, row counts, run saved queries.</p></div>
+          <div><h3>Schema &amp; metadata</h3><p>Read Access and SQL schemas, views, indexes, triggers, stored procedures, functions, and permissions; compare schemas across databases.</p></div>
+          <div><h3>VBA, live</h3><p>Read, search, import/export, compile, and run VBA in a running Access instance; surgical line- and procedure-level editing through the VBE.</p></div>
+          <div><h3>Forms &amp; reports</h3><p>Open, close, inspect layout and properties, and capture form images.</p></div>
+          <div><h3>Connections &amp; references</h3><p>Manage named connections, ping them, relink tables, and audit broken or registered references.</p></div>
+          <div><h3>Governance</h3><p>Licensing and read-only enforcement so write operations only happen when authorized.</p></div>
+        </div>
+        <p style="margin-top:var(--space-5);font-weight:600;color:var(--green-900)">RSL DataLink &mdash; Bridging the Gap between the world of AI and Legacy systems.</p>
+      </div>
+    </section>
+
+    <!-- For consultants -->
+    <section class="section service" id="consultants" aria-labelledby="consultants-title">
+      <div class="container">
+        <div class="section__intro">
+          <span class="eyebrow">For consultants</span>
+          <h2 id="consultants-title">A tool built by a consultant, for consultants.</h2>
+          <p class="lead">If you support Access and SQL Server systems for your own clients, RSL DataLink gives your AI assistant the same reach into those systems that you have.</p>
+        </div>
+        <div class="cards">
+          <div class="card">
+            <h3>Onboard an unknown system fast</h3>
+            <p>Point Claude at a client's database and have it list every object, read every module and trace linked tables before your first meeting. It works even when the database locks its system tables.</p>
+          </div>
+          <div class="card">
+            <h3>Review safely</h3>
+            <p>A fresh install runs read-only. Every read tool works without a key, so you can examine a client's production system knowing nothing will be changed.</p>
+          </div>
+          <div class="card">
+            <h3>Edit with confidence</h3>
+            <p>With a license, Claude edits VBA a line or a procedure at a time, compiles, and confirms each module was saved. Writes to data require an explicit confirmation.</p>
+          </div>
+          <div class="card">
+            <h3>Works with your tools</h3>
+            <p>Claude Desktop, Claude Code and VS Code. One Windows installer, no Python to install, an optional VS Code sidebar.</p>
+          </div>
+        </div>
+        <div class="callout placeholder" style="margin-top:var(--space-5)">
+          <h3>Licensing for consultants</h3>
+          <p>[Pricing: per seat, per year or per client site.] [Trial: length and how to request one.] [Volume or partner terms for firms.] [How keys are delivered and renewed.]</p>
+          <p style="margin-top:var(--space-3)"><a class="btn btn--outline" href="contact.html">Ask about a license</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access details -->
+    <section class="section section--alt service" id="access-details" aria-labelledby="details-title">
+      <div class="container">
+        <div class="section__intro">
+          <span class="eyebrow">Technical details</span>
+          <h2 id="details-title">Microsoft Access specifics</h2>
+          <p>Access is not just another SQL database, and generic database tools treat it like one. Here is what RSL DataLink handles for you. Select a topic to expand it.</p>
+        </div>
+        <div class="details-list">
+          <details open>
+            <summary>Two ways in: file-level and live Access</summary>
+            <div class="details__body">
+              <p>Many tasks do not need Access running at all. RSL DataLink reads tables, schema, linked tables and VBA source straight from the <code>.accdb</code> or <code>.mdb</code> file through the ACE OLEDB engine.</p>
+              <p>When the job needs Access itself (running VBA, editing modules, opening forms), it works through a live Access session over COM. If Access cannot be started the usual way, it starts <code>MSACCESS.EXE</code> itself and attaches to it.</p>
+            </div>
+          </details>
+          <details>
+            <summary>VBA editing that saves what it changes</summary>
+            <div class="details__body">
+              <p>Claude can read a single procedure, replace it, patch a fragment within it, or insert and append lines, all through the VBA editor. Every edit saves the module through the object that owns it and reports <code>Saved.</code> or <code>NOT SAVED</code> with the reason, so a form's code-behind is never lost when the form closes.</p>
+              <ul>
+                <li>Search all modules with a regular expression</li>
+                <li>Compile the project; a failed compile names the likely module instead of leaving Access's modal error box open</li>
+                <li>Run a <code>Sub</code> or evaluate a function, with clear guidance on which to use</li>
+              </ul>
+            </div>
+          </details>
+          <details>
+            <summary>Design locks and Access-only SQL</summary>
+            <div class="details__body">
+              <p>While a form is open in Design view, the ACE engine refuses the file (error 3734). Instead of failing, RSL DataLink reads through the running Access instance and labels the result so you know which path was used.</p>
+              <p>Queries that use Access-only functions such as <code>Nz</code> or your own VBA functions are re-run through Access automatically when the engine cannot evaluate them.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Locked-down and inherited databases</summary>
+            <div class="details__body">
+              <p>Older databases often deny read permission on the system tables (<code>MSysObjects</code>). RSL DataLink can still list every form, report, macro and module with its created and last-updated dates, which is often the first clue to how an undocumented system grew.</p>
+              <ul>
+                <li>List linked tables with their connection strings, and relink them</li>
+                <li>Audit broken and registered VBA references</li>
+                <li>Compact and repair a database in place</li>
+              </ul>
+            </div>
+          </details>
+          <details>
+            <summary>Forms and reports Claude can see</summary>
+            <div class="details__body">
+              <p>Open a form or report in any view with a filter, and dump its control layout with overlap, out-of-window and tab-order checks. Capture an image of a form so Claude can see what your users see.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Access with a SQL Server back end</summary>
+            <div class="details__body">
+              <p>The same server talks to SQL Server and Azure SQL directly: schema, indexes, keys, stored procedures and queries. That makes it practical to compare what the Access front end expects with what the server actually holds, and to plan an upsizing project with both sides in view.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Safety: read-only by default, confirm before writing</summary>
+            <div class="details__body">
+              <p>Without a license key every read tool works and every write tool is refused with a clear notice. With a key, data changes and destructive actions still require an explicit <code>confirm</code>, and a failed call is logged with its arguments (secrets removed) so there is a record of what was attempted.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Requirements</summary>
+            <div class="details__body">
+              <ul>
+                <li>Windows 10 or 11</li>
+                <li>32-bit Microsoft Access Database Engine (included with 32-bit Office, or the free x86 redistributable)</li>
+                <li>ODBC Driver 17 or 18 for SQL Server, for SQL Server connections</li>
+                <li>Claude Desktop, Claude Code or VS Code</li>
+                <li>No Python needed; the installer includes everything</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container cta__inner">
+        <div>
+          <h2 id="cta-title">Have a database that needs attention, or clients who do?</h2>
+          <p>Tell us what is going on. We usually reply within one business day.</p>
+        </div>
+        <a class="btn btn--primary" href="contact.html">Get in touch</a>
       </div>
     </section>
   </main>

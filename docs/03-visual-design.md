@@ -9,18 +9,28 @@
 
 ## Colours
 
+**Revised 2026-12-15** (client standup): the navy/teal palette was replaced with the "government
+green" of Houston Airports. The source is the live fly2houston.com site: the HOU (Hobby) airport card uses
+`#3D5936` text on a `#E5F3E2` tint. No public Houston Airports brand guide with official values was found,
+so these are matched from the live site. Amber stays as the single call-to-action colour, and the
+RSL DataLink logo keeps its own navy and cyan.
+
 | Name | Hex | Use |
 |------|-----|-----|
-| Navy 900 | `#0F2A44` | Headings, dark bands, footer |
-| Navy 700 | `#1D4466` | Hero gradient |
-| Teal 700 | `#0E6B77` | Links, labels |
-| Teal 600 | `#127C8A` | Icons, accents |
+| Green 900 | `#1E3320` | Headings, dark bands, footer |
+| Green 800 | `#2E4A2B` | Hero gradient |
+| Green 700 | `#3D5936` | Houston Airports green: links, labels, keyboard focus ring |
+| Green 600 | `#4E7244` | Icons, accents, check markers |
+| Green 100 | `#E5F3E2` | Houston Airports tint: icon tiles, callouts |
 | Amber 500 | `#E8A33D` | Primary "Get in touch" buttons only |
-| Ink | `#1C2430` | Body text |
+| Ink | `#1C241E` | Body text |
 | Slate 600 | `#4A5766` | Secondary text |
 | Surface | `#F6F8FA` | Alternate section background |
 
-All text/background pairs used meet WCAG AA contrast (lowest is 4.9:1).
+All text/background pairs used meet WCAG AA contrast: body text on white 15.9:1, Green 700 links on
+white 7.8:1 and on the tint 6.8:1, amber buttons with Green 900 text 6.3:1.
+The previous palette (Navy 900 `#0F2A44`, Navy 700 `#1D4466`, Teal 700 `#0E6B77`, Teal 600 `#127C8A`)
+is kept in git history.
 
 ## Fonts
 
