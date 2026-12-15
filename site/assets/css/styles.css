@@ -1,6 +1,7 @@
 /* ============================================================
    RSL Inc. website - styles.css
    ------------------------------------------------------------
+   2026-12-15  Add .product-logo for the RSL DataLink logo on the home page
    2026-12-10  Original creation: design tokens, layout, home page components
    ============================================================ */
 
@@ -217,6 +218,7 @@ a:hover { color: var(--navy-900); }
 .card a:hover { text-decoration: underline; }
 
 /* ---------- Split (DataLink feature) ---------- */
+.product-logo { display: block; width: 100%; max-width: 440px; height: auto; margin-bottom: var(--space-4); }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); align-items: center; }
 .checklist { list-style: none; padding: 0; margin: 0 0 var(--space-4); }
 .checklist li { position: relative; padding-left: 1.9rem; margin-bottom: var(--space-2); }
