@@ -21,7 +21,7 @@ and licensing, requirements.
 ## Questions for the client (needed before sign-off)
 
 ### About
-1. ~~Years of experience~~ Answered: 30 years.
+1. ~~Years of experience~~ Answered: 30+ years.
 2. ~~Background~~ Drafted from Richard's LinkedIn experience section; needs Richard's approval. Consulting clients are not named.
 3. A headshot (or approve going without a photo).
 4. ~~City for "Based in"~~ Answered: do not show a location.
