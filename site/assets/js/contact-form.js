@@ -9,9 +9,10 @@
 (function () {
   var SEND_TIMEOUT_MS = 20000;
 
-  function isContactButton(event) {
-    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) { return false; }
-    return Boolean(event.target.closest('a.btn[href="contact.html"]'));
+  // Returns the clicked contact button, or null. Pages in subfolders link to ../contact.html.
+  function contactButton(event) {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) { return null; }
+    return event.target.closest('a.btn[href$="contact.html"]');
   }
 
   function setUpForm(panel) {
@@ -74,7 +75,7 @@
   if (inline) {
     var inlineForm = setUpForm(inline);
     document.addEventListener('click', function (event) {
-      if (!isContactButton(event)) { return; }
+      if (!contactButton(event)) { return; }
       event.preventDefault();
       inlineForm.reset();
       inline.querySelector('[name="name"]').focus();
@@ -86,12 +87,16 @@
 
   var popup = null; // promise for { dialog, form }, created on first use
 
-  function buildPopup() {
-    return fetch('contact.html').then(function (response) {
+  function buildPopup(contactUrl) {
+    return fetch(contactUrl).then(function (response) {
       if (!response.ok) { throw new Error('contact.html returned ' + response.status); }
       return response.text();
     }).then(function (html) {
       var panel = new DOMParser().parseFromString(html, 'text/html').getElementById('contact-form');
+      // Links in the form are written relative to contact.html, not to the page showing the pop-up.
+      panel.querySelectorAll('a[href]').forEach(function (a) {
+        a.href = new URL(a.getAttribute('href'), contactUrl).href;
+      });
       var dialog = document.createElement('dialog');
       dialog.className = 'contact-dialog';
       dialog.setAttribute('aria-labelledby', 'contact-form-title');
@@ -114,9 +119,10 @@
   }
 
   document.addEventListener('click', function (event) {
-    if (!isContactButton(event)) { return; }
+    var link = contactButton(event);
+    if (!link) { return; }
     event.preventDefault();
-    popup = popup || buildPopup();
+    popup = popup || buildPopup(link.href);
     popup.then(function (p) {
       if (p.dialog.open) { return; }
       p.form.reset();
@@ -124,7 +130,7 @@
       p.dialog.querySelector('[name="name"]').focus();
     }).catch(function (err) {
       console.error(err);
-      window.location.href = 'contact.html';
+      window.location.href = link.href;
     });
   });
 })();
