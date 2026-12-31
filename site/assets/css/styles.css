@@ -1,6 +1,7 @@
 /* ============================================================
    RSL Inc. website - styles.css
    ------------------------------------------------------------
+   2026-12-31  Hero: .hero__banner (RSL DataLink logo panel) replaces .hero__visual illustration
    2026-12-15  Crisp off-white accent: dark-band buttons and focus ring now soft white (#F5F3EC) instead of
                mint; page, header and alt sections use soft whites (--paper, --surface); warmer rule lines
    2026-12-15  Replace amber accent with DataLink mint (#3EE08A) + cyan placeholders for a modern look;
@@ -188,18 +189,15 @@ a:hover { color: var(--green-900); }
 .hero .eyebrow { color: #b9dcb0; }
 .hero .lead { color: #dce8d8; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4); }
-.hero__visual {
-  aspect-ratio: 4 / 3;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  display: grid; place-items: center;
-  padding: var(--space-4);
+.hero__banner {
+  display: block; padding: var(--space-5) var(--space-4);
+  background: var(--paper); border-radius: 12px; box-shadow: var(--shadow);
 }
-.hero__visual svg { width: 100%; height: auto; }
+.hero__banner img { width: 100%; height: auto; }
 
 @media (max-width: 900px) {
   .hero__grid { grid-template-columns: 1fr; gap: var(--space-5); }
+  .hero__banner { order: -1; padding: var(--space-4) var(--space-3); }
   .hero { padding-block: var(--space-6); }
 }
 

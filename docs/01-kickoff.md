@@ -14,7 +14,7 @@ Taken from the company's existing software (RSL DataLink) until the client confi
 - Custom **Microsoft Access** database development and repair (forms, reports, VBA).
 - **SQL Server / Azure SQL** back ends, including moving Access data to SQL Server.
 - **VBA** automation and maintenance of existing databases.
-- **RSL DataLink**, the company's own product that lets Claude AI work directly with Access and
+- **RSL DataLink**, the company's own product that lets your AI agent work directly with Access and
   SQL Server databases and their VBA code.
 
 > ✅ Client to confirm: services list, wording, and whether RSL DataLink should be on the site.
