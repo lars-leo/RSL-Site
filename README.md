@@ -14,6 +14,7 @@ Website for Richard S. Leonard Inc. (RSL Inc.), built under the webmaster contra
 | `docs/01-kickoff.md` | Week 1: scope, page list and what is still needed from the client |
 | `docs/02-sitemap-wireframes.md` | Week 2 notes |
 | `docs/03-visual-design.md` | Week 3 notes and approval checklist |
+| `docs/06-contact-form.md` | Week 6: contact form and how to connect it to email |
 | `docs/mockups/` | Home page screenshots, desktop and phone |
 | `docs/content/` | Client-supplied copy, ready to drop into pages (e.g. `rsl-datalink.md`) |
 | `.github/workflows/pages.yml` | Deploys `site/` to GitHub Pages on every push to `main` |
