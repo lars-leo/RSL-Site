@@ -1,6 +1,7 @@
 # ============================================================
 # RSL Inc. website - pages.yml
 # ------------------------------------------------------------
+# 2026-12-31  Build _site/ first so files in articles/ become pages
 # 2026-12-10  Original creation: deploy site/ to GitHub Pages (staging) on push to main
 # ============================================================
 name: Deploy staging site
@@ -27,9 +28,14 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - run: python tools/build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4

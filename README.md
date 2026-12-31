@@ -7,7 +7,9 @@ Website for Richard S. Leonard Inc. (RSL Inc.), built under the webmaster contra
 
 | Path | What it is |
 |------|------------|
-| `site/` | The website itself: plain HTML, CSS and a little JavaScript. No build step. |
+| `site/` | The website itself: plain HTML, CSS and a little JavaScript. |
+| `articles/` | One Markdown file per article. See `articles/README.md` to add one. |
+| `tools/build_site.py` | Copies `site/` to `_site/` and adds the article pages. Runs on every deploy. |
 | `site/wireframes.html` | Week 2: sitemap and wireframes for every page |
 | `site/style-guide.html` | Week 3: colours, fonts and components |
 | `site/index.html` | Week 4: home page (also the full visual mockup) |
@@ -16,12 +18,22 @@ Website for Richard S. Leonard Inc. (RSL Inc.), built under the webmaster contra
 | `docs/03-visual-design.md` | Week 3 notes and approval checklist |
 | `docs/mockups/` | Home page screenshots, desktop and phone |
 | `docs/content/` | Client-supplied copy, ready to drop into pages (e.g. `rsl-datalink.md`) |
-| `.github/workflows/pages.yml` | Deploys `site/` to GitHub Pages on every push to `main` |
+| `.github/workflows/pages.yml` | Builds the site and deploys it to GitHub Pages on every push to `main` |
 
 ## Preview locally
 
 Open `site/index.html` in a browser, or run `python -m http.server -d site 8000` and visit
 http://localhost:8000.
+
+To see the articles too, build first and serve the result:
+
+```
+pip install -r tools/requirements.txt
+python tools/build_site.py
+python -m http.server -d _site 8000
+```
+
+If the site ever moves to another host, upload `_site/`, not `site/`.
 
 ## Staging
 
