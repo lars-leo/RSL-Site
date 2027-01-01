@@ -21,10 +21,10 @@ and licensing, requirements.
 ## Questions for the client (needed before sign-off)
 
 ### About
-1. What year did Richard start working with Access / VBA / SQL Server, and in which industries?
-2. One or two sentences of background: education, past employers or roles, notable systems.
+1. ~~Years of experience~~ Answered: 30+ years.
+2. ~~Background~~ Drafted from Richard's LinkedIn experience section; needs Richard's approval. Consulting clients are not named.
 3. A headshot (or approve going without a photo).
-4. City for "Based in [City], Nevada", and whether remote work for clients anywhere is correct.
+4. ~~City for "Based in"~~ Answered: do not show a location.
 5. Any Microsoft certifications or memberships to list? If none, the card is removed.
 6. Roughly how many legacy systems has Richard reviewed or rescued? A number or two short examples.
 
@@ -41,7 +41,7 @@ and licensing, requirements.
 14. Is the product sold now, or should the page say "available to selected consultants" / "join the waitlist"?
 15. Is the tool count still 60? (Client copy says 60; confirm before launch since releases add tools.)
 16. The home page says "Runs on your own machine; your data stays with you." The server runs locally and
-    licenses are checked offline, but data Claude reads is sent to the AI service the consultant uses.
+    licenses are checked offline, but data the AI agent reads is sent to the AI service the consultant uses.
     Suggest rewording to "Runs on your own machine; RSL Inc. never receives your data." Approve?
 
 ### Theme
