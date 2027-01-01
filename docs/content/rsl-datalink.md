@@ -1,6 +1,7 @@
 # Client copy — RSL DataLink
 
 **Received from client:** 2026-12-10 (Richard S. Leonard)
+**Revised:** 2026-12-31, from client standup notes (Lars): "Claude" and its apps reworded to "your AI agent" in any MCP client.
 **Status:** Client-supplied, approved wording. Use as written; do not edit without client sign-off.
 **Used on:**
 - `site/services.html#datalink` — the RSL DataLink block (Week 5, Dec 22). Primary home for this copy.
@@ -14,10 +15,10 @@
 
 **The missing bridge between AI assistants and your Microsoft Access + SQL Server stack.**
 
-RSL DataLink is a Model Context Protocol (MCP) server that gives Claude — in Claude Desktop,
-Claude Code, or VS Code — safe, first-class access to the databases real businesses still run on.
+RSL DataLink is a Model Context Protocol (MCP) server that gives your AI agent — in any
+desktop client or code editor that supports MCP — safe, first-class access to the databases real businesses still run on.
 No more copy-pasting schemas, hand-writing queries, or babysitting the VBA editor. You describe the
-outcome; Claude does the work directly against your live `.accdb`, `.mdb`, and SQL Server databases.
+outcome; your AI agent does the work directly against your live `.accdb`, `.mdb`, and SQL Server databases.
 
 Built to run in-process with 32-bit Office, it talks to Access the way Access expects to be talked
 to — through COM and DAO, with the hard-won edge cases already handled: cold-launch fallbacks,
@@ -39,7 +40,7 @@ linked-table relinking, modal-dialog watchdogs, and system-table permission hint
 
 - **Meets you where your data already lives** — no migration, no rewrite.
 - **Production-aware** — a read-only mode and a licensing gate keep writes deliberate.
-- **Battle-tested** — every tool error carries a plain-language hint that tells Claude (and you)
+- **Battle-tested** — every tool error carries a plain-language hint that tells your AI agent (and you)
   exactly what to do next.
 
 ---

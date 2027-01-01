@@ -2,6 +2,7 @@
 <!--
   RSL Inc. website - services.html
   2026-12-31  Add Articles to the header and footer menus
+  2026-12-31  AI agent wording made client-neutral (any MCP client), per client standup; remove location
   2026-12-15  Version stylesheet link so browsers fetch the updated CSS after each change
   2026-12-15  Professional tone for non-client copy (client-approved DataLink text unchanged)
   2026-12-15  Week 5: full Services page draft (assessment, build services, RSL DataLink, consultants, Access details)
@@ -13,7 +14,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Services and RSL DataLink | RSL Inc.</title>
-  <meta name="description" content="Legacy Access system assessments, custom Access databases, SQL Server upgrades, VBA repair, and RSL DataLink: an MCP server that connects Claude to Access and SQL Server, for consultants.">
+  <meta name="description" content="Legacy Access system assessments, custom Access databases, SQL Server upgrades, VBA repair, and RSL DataLink: an MCP server that connects your AI agent to Access and SQL Server, for consultants.">
   <meta property="og:title" content="RSL Inc. | Database Solutions">
   <meta property="og:description" content="Custom Microsoft Access and SQL Server databases that keep your business running.">
   <meta property="og:type" content="website">
@@ -25,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=2026-12-15d">
+  <link rel="stylesheet" href="assets/css/styles.css?v=2026-12-31-home">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -141,7 +142,7 @@
         <div class="two-col two-col--wide-left">
           <div class="prose client-copy">
             <p class="lead"><strong>The missing bridge between AI assistants and your Microsoft Access + SQL Server stack.</strong></p>
-            <p>RSL DataLink is a Model Context Protocol (MCP) server that gives Claude &mdash; in Claude Desktop, Claude Code, or VS Code &mdash; safe, first-class access to the databases real businesses still run on. No more copy-pasting schemas, hand-writing queries, or babysitting the VBA editor. You describe the outcome; Claude does the work directly against your live <code>.accdb</code>, <code>.mdb</code>, and SQL Server databases.</p>
+            <p>RSL DataLink is a Model Context Protocol (MCP) server that gives your AI agent &mdash; in any desktop client or code editor that supports MCP &mdash; safe, first-class access to the databases real businesses still run on. No more copy-pasting schemas, hand-writing queries, or babysitting the VBA editor. You describe the outcome; your AI agent does the work directly against your live <code>.accdb</code>, <code>.mdb</code>, and SQL Server databases.</p>
             <p>Built to run in-process with 32-bit Office, it talks to Access the way Access expects to be talked to &mdash; through COM and DAO, with the hard-won edge cases already handled: cold-launch fallbacks, linked-table relinking, modal-dialog watchdogs, and system-table permission hints.</p>
           </div>
           <div class="callout">
@@ -149,7 +150,7 @@
             <ul class="checklist">
               <li><strong>Meets you where your data already lives</strong> &mdash; no migration, no rewrite.</li>
               <li><strong>Production-aware</strong> &mdash; a read-only mode and a licensing gate keep writes deliberate.</li>
-              <li><strong>Battle-tested</strong> &mdash; every tool error carries a plain-language hint that tells Claude (and you) exactly what to do next.</li>
+              <li><strong>Battle-tested</strong> &mdash; every tool error carries a plain-language hint that tells your AI agent (and you) exactly what to do next.</li>
             </ul>
           </div>
         </div>
@@ -190,7 +191,7 @@
           </div>
           <div class="card">
             <h3>Fits existing tools</h3>
-            <p>Supports Claude Desktop, Claude Code and VS Code, with a single Windows installer and an optional VS Code sidebar.</p>
+            <p>Works with any AI agent or desktop client that supports MCP servers, with a single Windows installer and an optional VS Code sidebar.</p>
           </div>
         </div>
         <div class="callout placeholder" style="margin-top:var(--space-5)">
@@ -220,7 +221,7 @@
           <details>
             <summary>VBA editing that saves what it changes</summary>
             <div class="details__body">
-              <p>Claude can read a single procedure, replace it, patch a fragment within it, or insert and append lines, all through the VBA editor. Every edit saves the module through the object that owns it and reports <code>Saved.</code> or <code>NOT SAVED</code> with the reason, so a form's code-behind is never lost when the form closes.</p>
+              <p>Your AI agent can read a single procedure, replace it, patch a fragment within it, or insert and append lines, all through the VBA editor. Every edit saves the module through the object that owns it and reports <code>Saved.</code> or <code>NOT SAVED</code> with the reason, so a form's code-behind is never lost when the form closes.</p>
               <ul>
                 <li>Search all modules with a regular expression</li>
                 <li>Compile the project; a failed compile names the likely module instead of leaving Access's modal error box open</li>
@@ -247,9 +248,9 @@
             </div>
           </details>
           <details>
-            <summary>Forms and reports Claude can see</summary>
+            <summary>Forms and reports your AI agent can see</summary>
             <div class="details__body">
-              <p>Open a form or report in any view with a filter, and dump its control layout with overlap, out-of-window and tab-order checks. Capture an image of a form so Claude can see what your users see.</p>
+              <p>Open a form or report in any view with a filter, and dump its control layout with overlap, out-of-window and tab-order checks. Capture an image of a form so your AI agent can see what your users see.</p>
             </div>
           </details>
           <details>
@@ -271,7 +272,7 @@
                 <li>Windows 10 or 11</li>
                 <li>32-bit Microsoft Access Database Engine (included with 32-bit Office, or the free x86 redistributable)</li>
                 <li>ODBC Driver 17 or 18 for SQL Server, for SQL Server connections</li>
-                <li>Claude Desktop, Claude Code or VS Code</li>
+                <li>An AI agent or desktop client that supports MCP servers</li>
                 <li>No Python needed; the installer includes everything</li>
               </ul>
             </div>
@@ -314,7 +315,6 @@
           <ul>
             <li>[Phone number]</li>
             <li>[Email address]</li>
-            <li>[City], Nevada</li>
           </ul>
         </div>
       </div>
@@ -324,6 +324,6 @@
       </div>
     </div>
   </footer>
-  <script src="assets/js/main.js?v=2026-12-15d"></script>
+  <script src="assets/js/main.js?v=2026-12-31-home"></script>
 </body>
 </html>
