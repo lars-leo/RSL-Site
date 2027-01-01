@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <!--
   RSL Inc. website - index.html (Home)
+  2027-01-01  Modern refresh: new heading font and styles; facts moved into the hero, services beside their heading
   2026-12-31  Add Articles to the header and footer menus
   2026-12-31  Standup changes: DataLink banner moved into the hero (illustration removed), experience and
               database versions filled in, location removed, AI agent wording made client-neutral
@@ -22,14 +23,14 @@
   <meta property="og:description" content="Custom Microsoft Access and SQL Server databases that keep your business running.">
   <meta property="og:type" content="website">
   <meta name="robots" content="noindex">
-  <link rel="stylesheet" href="assets/css/contact-form.css?v=2026-12-31">
+  <link rel="stylesheet" href="assets/css/contact-form.css?v=2027-01-01">
   <script src="assets/js/contact-form.js?v=2026-12-31" defer></script>
   <link rel="icon" href="assets/img/rsl-datalink/favicon/favicon.ico" sizes="any">
   <link rel="icon" href="assets/img/rsl-datalink/svg/RSL_DataLink_mark_small.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=2026-12-31-home">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=2027-01-01">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -60,39 +61,39 @@
         <div>
           <span class="eyebrow">Microsoft Access &middot; SQL Server &middot; VBA</span>
           <h1>Databases that keep your business running.</h1>
+        </div>
+        <div>
           <p class="lead">RSL Inc. designs, repairs and modernizes the Access and SQL Server systems that small and mid-sized businesses depend on every day, so your data is fast, reliable and ready to grow.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="contact.html">Talk about your database</a>
             <a class="btn btn--secondary" href="services.html">See our services</a>
           </div>
         </div>
-        <a class="hero__banner" href="#datalink-title">
-          <img src="assets/img/rsl-datalink/svg/RSL_DataLink_horizontal_light_SQL.svg" alt="RSL DataLink: bridging modern AI and legacy systems" width="1600" height="400">
-        </a>
       </div>
-    </section>
-
-    <!-- Trust bar -->
-    <section class="trust" aria-label="At a glance">
       <div class="container">
-        <ul>
-          <li>30+ years building business databases</li>
-          <li>Microsoft Access 1997 to 365</li>
-          <li>SQL Server, Azure SQL &amp; Oracle</li>
-        </ul>
+        <div class="hero__panel">
+          <a class="hero__banner" href="#datalink-title">
+            <img src="assets/img/rsl-datalink/svg/RSL_DataLink_horizontal_light_SQL.svg" alt="RSL DataLink: bridging modern AI and legacy systems" width="1600" height="400">
+          </a>
+          <ul class="hero__facts" aria-label="At a glance">
+            <li>30+ years building business databases</li>
+            <li>Microsoft Access 1997 to 365</li>
+            <li>SQL Server, Azure SQL &amp; Oracle</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- Services -->
     <section class="section" aria-labelledby="services-title">
-      <div class="container">
+      <div class="container aside-layout">
         <div class="section__intro">
           <span class="eyebrow">What we do</span>
           <h2 id="services-title">From a single form fix to a full SQL Server move.</h2>
           <p class="lead">Whether your database was built last year or twenty years ago, we can make it faster, safer and easier to use.</p>
         </div>
         <div class="cards">
-          <article class="card">
+          <article class="card card--link">
             <div class="card__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
             </div>
@@ -100,7 +101,7 @@
             <p>New Access applications with clean forms, reports and workflows built around how your team actually works.</p>
             <a href="services.html#access">Learn more &rarr;</a>
           </article>
-          <article class="card">
+          <article class="card card--link">
             <div class="card__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01"/></svg>
             </div>
@@ -108,7 +109,7 @@
             <p>Move your Access data to SQL Server or Azure SQL for more users, more data and proper backups, while keeping the forms your staff know.</p>
             <a href="services.html#sql-server">Learn more &rarr;</a>
           </article>
-          <article class="card">
+          <article class="card card--link">
             <div class="card__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>
             </div>
@@ -116,7 +117,7 @@
             <p>Fix broken code, speed up slow screens and automate the repetitive work: imports, exports, reports and email.</p>
             <a href="services.html#vba">Learn more &rarr;</a>
           </article>
-          <article class="card">
+          <article class="card card--link">
             <div class="card__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/><path d="M10 12h4"/></svg>
             </div>
@@ -129,7 +130,7 @@
     </section>
 
     <!-- RSL DataLink -->
-    <section class="section section--alt" aria-labelledby="datalink-title">
+    <section class="section section--tint" aria-labelledby="datalink-title">
       <div class="container split">
         <div>
           <span class="eyebrow">Our product</span>
@@ -157,7 +158,7 @@
     </section>
 
     <!-- How we work -->
-    <section class="section" aria-labelledby="process-title">
+    <section class="section section--alt" aria-labelledby="process-title">
       <div class="container">
         <div class="section__intro">
           <span class="eyebrow">How we work</span>
@@ -173,7 +174,7 @@
     </section>
 
     <!-- Testimonial -->
-    <section class="section section--alt" aria-label="Client testimonial">
+    <section class="section" aria-label="Client testimonial">
       <div class="container quote placeholder">
         <span class="placeholder-note">Placeholder testimonial: awaiting client quote</span>
         <blockquote>&ldquo;Our order database went from something we worked around to something we rely on. RSL fixed in a week what we had lived with for years.&rdquo;</blockquote>

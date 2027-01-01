@@ -1,9 +1,10 @@
 /* ============================================================
    RSL Inc. website - articles.css
    ------------------------------------------------------------
+   2027-01-01  Modern refresh: wider list, rounder media, quotes in a tinted panel
    2026-12-31  Original creation: article list and article reading page (loaded after styles.css)
    ============================================================ */
-.article-list { list-style: none; margin: 0; padding: 0; max-width: 760px; }
+.article-list { list-style: none; margin: 0; padding: 0; max-width: 980px; }
 .article-list li { padding-block: var(--space-5); border-top: 1px solid var(--line); }
 .article-list li:first-child { border-top: 0; padding-top: 0; }
 .article-list h2 { font-size: var(--step-2); margin: var(--space-1) 0 var(--space-2); }
@@ -20,7 +21,8 @@
 .article__body li { margin-bottom: var(--space-2); }
 .article__body img { height: auto; border-radius: var(--radius); margin-block: var(--space-4); }
 .article__body iframe { width: 100%; border: 0; margin-block: var(--space-4); }
-.article__body blockquote { margin: var(--space-4) 0; padding-left: var(--space-4); border-left: 4px solid var(--green-600); color: var(--slate-600); }
+.article__body blockquote { margin: var(--space-4) 0; padding: var(--space-4); border-radius: var(--radius); background: var(--green-100); color: var(--green-900); }
+.article__body blockquote > :last-child { margin-bottom: 0; }
 .article__body pre { background: var(--green-900); color: #dce8d8; border-radius: var(--radius); padding: var(--space-4); overflow-x: auto; line-height: 1.6; }
 .article__body pre code { background: none; color: inherit; padding: 0; }
 .article__body table { display: block; overflow-x: auto; border-collapse: collapse; margin-bottom: var(--space-4); }

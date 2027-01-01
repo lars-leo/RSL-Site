@@ -45,7 +45,7 @@ One-time setup: repository **Settings → Pages → Build and deployment → Sou
 
 ## Placeholders
 
-Anything still waiting on the client is wrapped in a dashed amber outline (`.placeholder`) and
+Anything still waiting on the client is wrapped in a dashed cyan outline (`.placeholder`) and
 listed in `docs/01-kickoff.md` section 6. Search for `placeholder` and `[` to find them all.
 Remove the staging banner and `noindex` tags at go-live.
 

@@ -22,11 +22,15 @@ DataLink logo) with Green 900 text on dark bands. Staging placeholders use a das
 buttons and the focus ring on dark bands; the page and header use Paper `#FBFAF7` and alternate sections
 Surface `#F3F2EC`. Cards stay pure white so they stand out.
 
+**Modern refresh 2027-01-01** (Lars: "make the site look more modern"): the colours stay the same, used more boldly.
+Green 700 now fills the hero and call-to-action panels, which are inset with rounded corners; headings are larger
+and sans-serif; buttons are fully round; labels are in sentence case. The last amber (code sample strings) is gone.
+
 | Name | Hex | Use |
 |------|-----|-----|
-| Green 900 | `#1E3320` | Headings, dark bands, footer |
-| Green 800 | `#2E4A2B` | Hero gradient |
-| Green 700 | `#3D5936` | Houston Airports green: links, labels, keyboard focus ring |
+| Green 900 | `#1E3320` | Headings, code panel |
+| Green 800 | `#2E4A2B` | Spare dark green |
+| Green 700 | `#3D5936` | Houston Airports green: hero and call-to-action panels, buttons, links, labels, keyboard focus ring |
 | Green 600 | `#4E7244` | Icons, accents, check markers |
 | Green 100 | `#E5F3E2` | Houston Airports tint: icon tiles, callouts |
 | Cream | `#F5F3EC` | Primary buttons and focus ring on dark bands |
@@ -43,9 +47,9 @@ is kept in git history.
 
 ## Fonts
 
-- Headings: **Source Serif 4**, semibold (Google Fonts, free).
+- Headings: **Schibsted Grotesk**, bold (Google Fonts, free).
 - Body and interface: **Inter** (Google Fonts, free).
-- Fallbacks: Georgia for headings, the device's system font for body.
+- Fallbacks: Inter, then the device's system font.
 
 ## Approval checklist (client)
 
