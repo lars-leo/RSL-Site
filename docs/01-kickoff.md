@@ -66,7 +66,7 @@ Taken from the company's existing software (RSL DataLink) until the client confi
 - **Source:** GitHub repository `lars-leo/RSL-Site`. Every change is reviewed in a pull request.
 - **Staging:** GitHub Pages, deployed automatically from the `main` branch.
 - **Production (proposed):** the same GitHub Pages site pointed at the company domain, with free
-  HTTPS. If the client prefers an existing host, the `site/` folder can be uploaded there as-is.
+  HTTPS. If the client prefers an existing host, the built `_site/` folder (see README) can be uploaded there.
 - **Contact form (week 6):** a form-to-email service such as Formspree (free tier) or the
   existing host's form handler. To be decided with the client.
 

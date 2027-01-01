@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!--
+  RSL Inc. website - articles.html
+  2027-01-01  Modern refresh: new heading font and styles
+  2026-12-31  Original creation: article list. tools/build_site.py fills in the list and also uses this
+              page's head, header and footer for every article page
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Articles | RSL Inc. and RSL DataLink</title>
+  <meta name="description" content="Articles from RSL Inc. on Microsoft Access, VBA, SQL Server and RSL DataLink.">
+  <meta property="og:title" content="Articles | RSL Inc.">
+  <meta property="og:description" content="Articles from RSL Inc. on Microsoft Access, VBA, SQL Server and RSL DataLink.">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="assets/css/contact-form.css?v=2027-01-01">
+  <script src="assets/js/contact-form.js?v=2026-12-31" defer></script>
+  <link rel="icon" href="assets/img/rsl-datalink/favicon/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/rsl-datalink/svg/RSL_DataLink_mark_small.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Schibsted+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=2027-01-01">
+  <link rel="stylesheet" href="assets/css/articles.css?v=2027-01-01">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="staging-banner">Staging preview: dashed outlines mark placeholder text and images awaiting client content.</div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="RSL DataLink home">
+        <img src="assets/img/rsl-datalink/svg/RSL_DataLink_mark_small.svg" alt="" width="44" height="44"><span class="brand__name"><b>RSL</b> Data<span>Link</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="articles.html" aria-current="page">Articles</a></li>
+          <li><a class="btn btn--primary" href="contact.html">Get in touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--dark">
+      <div class="container">
+        <span class="eyebrow">Articles</span>
+        <h1>Articles from RSL Inc.</h1>
+        <p class="lead">Published writing on Microsoft Access, VBA, SQL Server and RSL DataLink.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="All articles">
+      <div class="container">
+        <!-- ARTICLES:START  tools/build_site.py replaces everything up to the end marker once articles/ has an article -->
+        <p class="placeholder">[RSL's published articles will be listed here, newest first.]</p>
+        <!-- ARTICLES:END -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <img class="footer-logo" src="assets/img/rsl-datalink/svg/RSL_DataLink_horizontal_dark_SQL.svg" alt="RSL DataLink" width="240" height="60">
+          <p style="margin-top:1rem;max-width:34ch">Custom Microsoft Access and SQL Server database solutions for growing businesses.</p>
+        </div>
+        <div>
+          <h3>Site</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="placeholder">
+          <h3>Contact</h3>
+          <ul>
+            <li>[Phone number]</li>
+            <li>[Email address]</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; <span id="year">2026</span> Richard S. Leonard Inc. All rights reserved.</span>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js?v=2026-12-31-home"></script>
+</body>
+</html>

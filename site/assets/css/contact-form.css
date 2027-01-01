@@ -1,11 +1,16 @@
 /* ============================================================
    RSL Inc. website - contact-form.css
    ------------------------------------------------------------
+   2027-01-01  Modern refresh: form in a white card beside the page title, softer fields, rounder pop-up
    2026-12-31  Original creation: contact form and its pop-up
    ============================================================ */
-.contact-form { max-width: 560px; }
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-5) var(--space-6); align-items: start; padding-block: clamp(2.5rem, 6vw, 5.5rem) var(--space-7); }
+.contact-layout > * { min-width: 0; }
+.contact-layout .lead { max-width: 32ch; }
+.contact-layout .contact-form { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: clamp(1.5rem, 3.5vw, 2.5rem); }
+@media (max-width: 900px) { .contact-layout { grid-template-columns: 1fr; } }
 .contact-form [hidden] { display: none; }
-.contact-form h2 { margin-bottom: var(--space-2); }
+.contact-form h2 { font-size: clamp(1.6rem, 3vw, 2rem); margin-bottom: var(--space-2); }
 .contact-form__intro { color: var(--slate-600); }
 .contact-form__field { margin-bottom: var(--space-3); }
 .contact-form__field label { display: block; font-weight: 600; margin-bottom: var(--space-1); }
@@ -14,30 +19,31 @@
   display: block; width: 100%;
   font: inherit; color: var(--ink); background: var(--white);
   border: 1px solid #7d877c; border-radius: var(--radius);
-  padding: 0.65rem 0.8rem;
+  padding: 0.8rem 1rem; transition: border-color .15s, box-shadow .15s;
 }
+.contact-form__field input:focus, .contact-form__field textarea:focus { outline: none; border-color: var(--green-700); box-shadow: 0 0 0 3px rgba(61, 89, 54, 0.35); }
 .contact-form__field textarea { min-height: 8rem; resize: vertical; }
 .contact-form .btn { font-family: inherit; cursor: pointer; }
 .contact-form .btn:disabled { opacity: 0.7; cursor: default; }
 .contact-form__trap { display: none; }
 .contact-form__error {
-  background: #fdecea; color: #7a1c14; border-left: 4px solid #b3261e;
-  border-radius: 0 var(--radius) var(--radius) 0; padding: var(--space-3);
+  background: #fdecea; color: #7a1c14; border: 1px solid #b3261e;
+  border-radius: var(--radius); padding: var(--space-3);
 }
 .contact-form__privacy { font-size: var(--step--1); color: var(--slate-600); margin: var(--space-3) 0 0; }
 .contact-form__thanks:focus { outline: none; }
 
 .contact-dialog {
   width: min(100% - 2rem, 560px); max-height: calc(100dvh - 2rem); overflow-y: auto;
-  border: 0; border-radius: 12px; padding: 0;
+  border: 0; border-radius: var(--radius-lg); padding: 0;
   background: var(--paper); color: var(--ink); box-shadow: 0 24px 64px rgba(30, 51, 32, 0.35);
 }
 .contact-dialog::backdrop { background: rgba(21, 38, 26, 0.65); }
-.contact-dialog .contact-form { padding: var(--space-4); }
+.contact-dialog .contact-form { padding: clamp(1.5rem, 4vw, 2.25rem); }
 .contact-dialog .contact-form h2 { padding-right: 2.5rem; }
 .contact-dialog__close {
   position: absolute; top: 0.75rem; right: 0.75rem;
-  width: 44px; height: 44px; border: 0; border-radius: var(--radius);
+  width: 44px; height: 44px; border: 0; border-radius: 50%;
   background: none; color: var(--green-900); font-size: 1.75rem; line-height: 1; cursor: pointer;
 }
 .contact-dialog__close:hover { background: var(--green-100); }
